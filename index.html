@@ -1,0 +1,2409 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="metaTitle">TrámiteClaro | Guías Prácticas de Finanzas Personales y Trámites en España</title>
+    <meta id="metaDescription" name="description" content="Guías paso a paso sobre trámites administrativos, ayudas públicas, calculadoras financieras (sueldo neto, interés compuesto, finiquito) y ahorro personal con fuentes oficiales.">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+    <link id="metaCanonical" rel="canonical" href="https://tramiteclaro.es/">
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="TrámiteClaro">
+    <meta id="ogTitle" property="og:title" content="TrámiteClaro | Guías Prácticas de Finanzas Personales y Trámites">
+    <meta id="ogDescription" property="og:description" content="Traducimos la burocracia y las finanzas personales a pasos claros con calculadoras gratuitas y fuentes oficiales.">
+    <meta property="og:locale" content="es_ES">
+
+    <!-- Datos Estructurados JSON-LD Dinámicos -->
+    <script id="structuredData" type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "TrámiteClaro",
+      "description": "Portal divulgativo de educación financiera básica, calculadoras prácticas y guías paso a paso sobre trámites administrativos en España.",
+      "inLanguage": "es-ES"
+    }
+    </script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            800: '#163859',
+                            900: '#0F2942',
+                            950: '#091A2B',
+                        },
+                        emerald: {
+                            600: '#0D7A5F',
+                            700: '#0A614B',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #F8FAFC;
+            color: #1E293B;
+        }
+        .prose-article h2 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 1.45rem;
+            font-weight: 700;
+            color: #0F2942;
+            margin-top: 2.25rem;
+            margin-bottom: 0.85rem;
+            scroll-margin-top: 6.5rem;
+        }
+        .prose-article h3 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 1.18rem;
+            font-weight: 700;
+            color: #163859;
+            margin-top: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .prose-article p {
+            margin-bottom: 1.15rem;
+            line-height: 1.75;
+            color: #334155;
+            font-size: 1.01rem;
+        }
+        .prose-article ul, .prose-article ol {
+            margin-bottom: 1.35rem;
+            padding-left: 1.5rem;
+            color: #334155;
+        }
+        .prose-article ul {
+            list-style-type: disc;
+        }
+        .prose-article ol {
+            list-style-type: decimal;
+        }
+        .prose-article li {
+            margin-bottom: 0.55rem;
+            line-height: 1.7;
+        }
+        .prose-article table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            font-size: 0.92rem;
+            border-radius: 0.75rem;
+            overflow: hidden;
+            border: 1px solid #E2E8F0;
+        }
+        .prose-article th {
+            background-color: #0F2942;
+            color: #FFFFFF;
+            text-align: left;
+            padding: 0.8rem 1rem;
+            font-weight: 600;
+        }
+        .prose-article td {
+            padding: 0.75rem 1rem;
+            border-bottom: 1px solid #E2E8F0;
+            background-color: #FFFFFF;
+            vertical-align: top;
+        }
+        .prose-article tr:nth-child(even) td {
+            background-color: #F8FAFC;
+        }
+        .callout-box {
+            border-radius: 0.875rem;
+            padding: 1rem 1.25rem;
+            margin: 1.5rem 0;
+            font-size: 0.94rem;
+            line-height: 1.65;
+        }
+        .callout-info {
+            background-color: #F0FDF4;
+            border-left: 4px solid #0D7A5F;
+            color: #064E3B;
+        }
+        .callout-warn {
+            background-color: #FFFBEB;
+            border-left: 4px solid #D97706;
+            color: #78350F;
+        }
+        .callout-docs {
+            background-color: #EFF6FF;
+            border-left: 4px solid #1D4ED8;
+            color: #1E3A8A;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-emerald-600 selection:text-white">
+
+    <!-- Barra Superior Informativa (Transparencia YMYL) -->
+    <div class="bg-navy-950 text-slate-300 text-xs py-2 px-4 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-2">
+                <span class="inline-block w-2 h-2 rounded-full bg-emerald-500"></span>
+                <span>Guías verificadas con fuentes oficiales (AEAT, Seguridad Social, SEPE y BOE)</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="/sobre-nosotros/" onclick="navigateTo('/sobre-nosotros/', event)" class="hover:text-white transition">Equipo Editorial</a>
+                <span class="text-slate-600">|</span>
+                <a href="/contacto/" onclick="navigateTo('/contacto/', event)" class="hover:text-white transition">Contacto</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cabecera Principal (Navegación semántica accesible) -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-40 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 md:h-20 gap-4">
+                <!-- Logotipo -->
+                <a href="/" onclick="navigateTo('/', event)" class="flex items-center gap-2.5 text-left group focus:outline-none">
+                    <div class="w-10 h-10 rounded-xl bg-navy-900 flex items-center justify-center text-white shadow-sm group-hover:bg-emerald-600 transition-colors">
+                        <i data-lucide="landmark" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <span class="font-display font-extrabold text-xl tracking-tight text-navy-900 block leading-none">
+                            Trámite<span class="text-emerald-600">Claro</span>
+                        </span>
+                        <span class="text-[11px] text-slate-600 font-medium tracking-wide">Finanzas &amp; Burocracia Útil</span>
+                    </div>
+                </a>
+
+                <!-- Menú Desktop -->
+                <nav class="hidden md:flex items-center gap-1 lg:gap-2" aria-label="Navegación principal">
+                    <a href="/" onclick="filterCategory('todos', event)" id="nav-todos" class="nav-btn px-3.5 py-2 rounded-lg text-sm font-semibold text-navy-900 bg-slate-100 transition">
+                        Inicio
+                    </a>
+                    <a href="/categoria/tramites/" onclick="filterCategory('Trámites y Ayudas', event)" id="nav-tramites" class="nav-btn px-3.5 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-navy-900 hover:bg-slate-50 transition">
+                        Trámites y Ayudas
+                    </a>
+                    <a href="/#calculadoras-section" onclick="scrollToCalculators(event)" class="nav-btn px-3.5 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-navy-900 hover:bg-slate-50 transition flex items-center gap-1.5">
+                        <i data-lucide="calculator" class="w-4 h-4 text-emerald-600"></i>
+                        Calculadoras
+                    </a>
+                    <a href="/categoria/finanzas/" onclick="filterCategory('Finanzas Personales', event)" id="nav-finanzas" class="nav-btn px-3.5 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-navy-900 hover:bg-slate-50 transition">
+                        Finanzas Personales
+                    </a>
+                </nav>
+
+                <!-- Buscador en tiempo real -->
+                <div class="hidden sm:flex items-center relative w-56 lg:w-72">
+                    <i data-lucide="search" class="w-4 h-4 text-slate-500 absolute left-3.5 pointer-events-none"></i>
+                    <input
+                        type="search"
+                        id="searchInput"
+                        oninput="handleSearch(this.value)"
+                        placeholder="Buscar guía, ayuda, finiquito..."
+                        aria-label="Buscar guías y artículos"
+                        class="w-full pl-10 pr-4 py-2 bg-slate-100 border border-slate-200 focus:border-emerald-600 focus:bg-white rounded-xl text-sm text-slate-800 placeholder-slate-500 focus:outline-none transition"
+                    >
+                </div>
+
+                <!-- Botón Menú Móvil -->
+                <button onclick="toggleMobileMenu()" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileMenu" class="md:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none" aria-label="Abrir menú principal">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+
+            <!-- Buscador Móvil y Menú Desplegable -->
+            <div id="mobileMenu" class="hidden md:hidden pb-4 pt-2 border-t border-slate-100 space-y-3">
+                <div class="relative">
+                    <i data-lucide="search" class="w-4 h-4 text-slate-500 absolute left-3.5 top-3 pointer-events-none"></i>
+                    <input
+                        type="search"
+                        id="mobileSearchInput"
+                        oninput="handleSearch(this.value)"
+                        placeholder="Buscar guía, ayuda, finiquito..."
+                        aria-label="Buscar guías en móvil"
+                        class="w-full pl-10 pr-4 py-2.5 bg-slate-100 rounded-xl text-sm text-slate-800 focus:bg-white focus:ring-2 focus:ring-emerald-600 focus:outline-none"
+                    >
+                </div>
+                <div class="grid grid-cols-2 gap-2">
+                    <a href="/" onclick="filterCategory('todos', event); toggleMobileMenu();" class="px-3 py-2.5 rounded-xl text-sm font-semibold bg-slate-100 text-navy-900 text-left">
+                        Todas las Guías
+                    </a>
+                    <a href="/categoria/tramites/" onclick="filterCategory('Trámites y Ayudas', event); toggleMobileMenu();" class="px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 text-left">
+                        Trámites y Ayudas
+                    </a>
+                    <a href="/categoria/finanzas/" onclick="filterCategory('Finanzas Personales', event); toggleMobileMenu();" class="px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 text-left">
+                        Finanzas Personales
+                    </a>
+                    <a href="/#calculadoras-section" onclick="scrollToCalculators(event); toggleMobileMenu();" class="px-3 py-2.5 rounded-xl text-sm font-medium text-emerald-700 bg-emerald-50 text-left flex items-center gap-1.5">
+                        <i data-lucide="calculator" class="w-4 h-4"></i> Calculadoras
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- CONTENEDOR PRINCIPAL DINÁMICO -->
+    <main class="flex-grow">
+
+        <!-- ========================================================= -->
+        <!-- VISTA 1: PORTADA PRINCIPAL (INICIO)                        -->
+        <!-- ========================================================= -->
+        <div id="view-inicio" class="view-section">
+
+            <!-- Hero Editorial -->
+            <section class="bg-gradient-to-br from-navy-950 via-navy-900 to-navy-800 text-white py-12 md:py-16 px-4">
+                <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-5">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-emerald-300 text-xs font-semibold">
+                            <i data-lucide="shield-check" class="w-4 h-4"></i>
+                            <span>Información divulgativa contrastada con boletines oficiales</span>
+                        </div>
+                        <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
+                            Tus trámites y finanzas personales, explicados <span class="text-emerald-400">sin letra pequeña</span>.
+                        </h1>
+                        <p class="text-slate-200 text-base sm:text-lg max-w-2xl leading-relaxed">
+                            Traducimos la burocracia de la Seguridad Social, Hacienda y prestaciones públicas a pasos sencillos, acompañados de 3 calculadoras gratuitas para tomar mejores decisiones con tu dinero.
+                        </p>
+                        <div class="flex flex-wrap gap-3 pt-2">
+                            <a href="/#calculadoras-section" onclick="scrollToCalculators(event)" class="px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm shadow-md transition flex items-center gap-2">
+                                <i data-lucide="calculator" class="w-4 h-4"></i>
+                                Usar Calculadoras Gratis
+                            </a>
+                            <a href="/#guias-section" onclick="document.getElementById('guias-section').scrollIntoView({behavior:'smooth'}); return false;" class="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-sm border border-white/20 transition">
+                                Explorar 7 Guías Paso a Paso
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta Resumen de Temas Populares -->
+                    <div class="lg:col-span-5 bg-white/5 backdrop-blur-sm border border-white/15 rounded-2xl p-6 space-y-4">
+                        <div class="flex items-center justify-between border-b border-white/15 pb-3">
+                            <span class="text-sm font-semibold text-white">Consultas más frecuentes</span>
+                            <span class="text-xs text-emerald-300 font-medium">Acceso directo</span>
+                        </div>
+                        <ul class="space-y-2 text-sm">
+                            <li>
+                                <a href="/guias/sueldo-neto-irpf/" onclick="openArticle('sueldo-neto-irpf', event)" class="w-full text-left p-2.5 rounded-xl hover:bg-white/10 transition flex items-center justify-between group">
+                                    <span class="text-slate-100 group-hover:text-white">Cómo calcular tu sueldo neto y tramos de IRPF</span>
+                                    <i data-lucide="arrow-right" class="w-4 h-4 text-emerald-400 group-hover:translate-x-1 transition-transform shrink-0"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="/guias/calcular-finiquito/" onclick="openArticle('calcular-finiquito', event)" class="w-full text-left p-2.5 rounded-xl hover:bg-white/10 transition flex items-center justify-between group">
+                                    <span class="text-slate-100 group-hover:text-white">Cómo calcular y revisar tu finiquito antes de firmar</span>
+                                    <i data-lucide="arrow-right" class="w-4 h-4 text-emerald-400 group-hover:translate-x-1 transition-transform shrink-0"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="/guias/certificado-digital/" onclick="openArticle('certificado-digital', event)" class="w-full text-left p-2.5 rounded-xl hover:bg-white/10 transition flex items-center justify-between group">
+                                    <span class="text-slate-100 group-hover:text-white">Obtener el Certificado Digital FNMT paso a paso</span>
+                                    <i data-lucide="arrow-right" class="w-4 h-4 text-emerald-400 group-hover:translate-x-1 transition-transform shrink-0"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="/guias/paro-sepe/" onclick="openArticle('paro-sepe', event)" class="w-full text-left p-2.5 rounded-xl hover:bg-white/10 transition flex items-center justify-between group">
+                                    <span class="text-slate-100 group-hover:text-white">Requisitos y cálculo de la prestación por desempleo</span>
+                                    <i data-lucide="arrow-right" class="w-4 h-4 text-emerald-400 group-hover:translate-x-1 transition-transform shrink-0"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ========================================================= -->
+            <!-- SECCIÓN DE 3 CALCULADORAS FINANCIERAS INTERACTIVAS        -->
+            <!-- ========================================================= -->
+            <section id="calculadoras-section" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+                <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-6 gap-4">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Herramientas Financieras y Laborales</span>
+                        <h2 class="font-display text-2xl sm:text-3xl font-bold text-navy-900 mt-1">Calculadoras Gratuitas y Orientativas</h2>
+                    </div>
+                    <!-- Selector de Pestañas -->
+                    <div class="inline-flex flex-wrap p-1.5 bg-slate-200/80 rounded-xl self-start gap-1" role="tablist" aria-label="Selector de calculadoras">
+                        <button role="tab" aria-selected="true" aria-controls="calc-panel-neto" onclick="switchCalcTab('neto')" id="tab-calc-neto" class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-white text-navy-900 shadow-sm transition">
+                            1. Sueldo Neto e IRPF
+                        </button>
+                        <button role="tab" aria-selected="false" aria-controls="calc-panel-compuesto" onclick="switchCalcTab('compuesto')" id="tab-calc-compuesto" class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium text-slate-700 hover:text-navy-900 transition">
+                            2. Interés Compuesto e Inflación
+                        </button>
+                        <button role="tab" aria-selected="false" aria-controls="calc-panel-finiquito" onclick="switchCalcTab('finiquito')" id="tab-calc-finiquito" class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium text-slate-700 hover:text-navy-900 transition">
+                            3. Finiquito e Indemnización
+                        </button>
+                    </div>
+                </div>
+
+                <!-- CALCULADORA 1: SUELDO BRUTO A NETO -->
+                <div id="calc-panel-neto" role="tabpanel" aria-labelledby="tab-calc-neto" class="bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden">
+                    <div class="grid lg:grid-cols-12">
+                        <!-- Controles -->
+                        <div class="lg:col-span-7 p-6 sm:p-8 space-y-6 border-b lg:border-b-0 lg:border-r border-slate-200">
+                            <div>
+                                <h3 class="font-display text-lg font-bold text-navy-900">Calculadora de Sueldo Neto Anual y Mensual (España)</h3>
+                                <p class="text-sm text-slate-600 mt-1">Estima tus cotizaciones a la Seguridad Social y la retención progresiva de IRPF aplicando reducción por rendimientos del trabajo y mínimo personal/familiar.</p>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="grossSalary" class="block text-sm font-semibold text-slate-700 mb-1.5">Salario Bruto Anual (€)</label>
+                                    <input type="number" id="grossSalary" value="28000" min="5000" max="500000" step="500" oninput="calculateNetSalary()" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-600 focus:ring-2 focus:ring-emerald-600/20 focus:outline-none font-semibold text-navy-900">
+                                </div>
+
+                                <div>
+                                    <label for="numPayments" class="block text-sm font-semibold text-slate-700 mb-1.5">Número de Pagas</label>
+                                    <select id="numPayments" onchange="calculateNetSalary()" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-600 focus:outline-none bg-white text-slate-800 font-medium">
+                                        <option value="12">12 pagas (extras prorrateadas)</option>
+                                        <option value="14" selected>14 pagas (12 meses + 2 extras)</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <label for="contractType" class="block text-sm font-semibold text-slate-700 mb-1.5">Tipo de Contrato</label>
+                                    <select id="contractType" onchange="calculateNetSalary()" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-600 focus:outline-none bg-white text-slate-800 font-medium">
+                                        <option value="indefinido" selected>Indefinido (6,50% SS trabajador)</option>
+                                        <option value="temporal">Temporal / Duración det. (6,55% SS)</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <label for="familySituation" class="block text-sm font-semibold text-slate-700 mb-1.5">Situación Familiar</label>
+                                    <select id="familySituation" onchange="calculateNetSalary()" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-600 focus:outline-none bg-white text-slate-800 font-medium">
+                                        <option value="single" selected>Soltero/a sin hijos (Mínimo 5.550 €)</option>
+                                        <option value="children1">Con 1 hijo a cargo (+2.400 € mín.)</option>
+                                        <option value="children2">Con 2 o más hijos (+5.100 € mín.)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <!-- Nota Metodológica Transparente -->
+                            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 text-xs text-slate-600 leading-relaxed space-y-1.5">
+                                <p><strong class="text-navy-900">Metodología y fuentes oficiales (2026):</strong> Se deducen cotizaciones sociales del trabajador conforme a la Orden de Cotización vigente y la DT 43ª LGSS (contingencias comunes 4,70 %, desempleo 1,55 % o 1,60 %, formación profesional 0,10 % y MEI 0,15 % en 2026 hasta la base máxima anual de referencia), 2.000 € de gastos deducibles generales (art. 19.2.f LIRPF), la reducción por rendimientos del trabajo (art. 20 LIRPF) y el mínimo personal y familiar (arts. 57-58 LIRPF).</p>
+                                <p class="text-slate-500"><em>Supuesto orientativo:</em> Aplica la escala agregada de referencia (estatal + autonómica tipo). El tipo de retención definitivo en nómina puede variar según la comunidad autónoma de residencia, discapacidad o contratos inferiores al año.</p>
+                            </div>
+                        </div>
+
+                        <!-- Resultados -->
+                        <div class="lg:col-span-5 bg-slate-50 p-6 sm:p-8 flex flex-col justify-between">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Desglose Estimado</span>
+                                <div class="mt-3 bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+                                    <div class="text-sm text-slate-600">Sueldo Neto Mensual (<span id="resPaymentsLabel">14 pagas</span>)</div>
+                                    <div id="resNetMonthly" class="font-display text-3xl sm:text-4xl font-extrabold text-emerald-700 mt-1">1.638,00 €</div>
+                                    <div class="text-xs text-slate-600 mt-2 pt-2 border-t border-slate-100 flex justify-between">
+                                        <span>Sueldo Neto Anual Total:</span>
+                                        <strong id="resNetAnnual" class="text-navy-900">22.932,00 €</strong>
+                                    </div>
+                                </div>
+
+                                <div class="mt-5 space-y-2.5 text-sm">
+                                    <div class="flex justify-between items-center py-1.5 border-b border-slate-200/80">
+                                        <span class="text-slate-600">Salario Bruto Anual</span>
+                                        <span id="resGrossAnnual" class="font-semibold text-navy-900">28.000,00 €</span>
+                                    </div>
+                                    <div class="flex justify-between items-center py-1.5 border-b border-slate-200/80">
+                                        <span class="text-slate-600">Cotización Seguridad Social</span>
+                                        <span id="resSS" class="font-semibold text-rose-700">- 1.820,00 €</span>
+                                    </div>
+                                    <div class="flex justify-between items-center py-1.5 border-b border-slate-200/80">
+                                        <span class="text-slate-600">Retención IRPF (Tipo ef. <span id="resIrpfPct">11,60%</span>)</span>
+                                        <span id="resIrpf" class="font-semibold text-rose-700">- 3.248,00 €</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mt-6 pt-4 border-t border-slate-200 flex items-center justify-between text-xs text-slate-600">
+                                <span>¿Cómo funcionan los tramos?</span>
+                                <a href="/guias/sueldo-neto-irpf/" onclick="openArticle('sueldo-neto-irpf', event)" class="text-emerald-700 font-semibold hover:underline">Leer guía completa de IRPF →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CALCULADORA 2: INTERÉS COMPUESTO E INFLACIÓN -->
+                <div id="calc-panel-compuesto" role="tabpanel" aria-labelledby="tab-calc-compuesto" class="hidden bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden">
+                    <div class="grid lg:grid-cols-12">
+                        <!-- Controles -->
+                        <div class="lg:col-span-6 p-6 sm:p-8 space-y-5 border-b lg:border-b-0 lg:border-r border-slate-200">
+                            <div>
+                                <h3 class="font-display text-lg font-bold text-navy-900">Simulador de Interés Compuesto e Inflación</h3>
+                                <p class="text-sm text-slate-600 mt-1">Proyecta el crecimiento de tu patrimonio comparando el capital nominal frente a su poder adquisitivo real descontando la inflación.</p>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="initialCapital" class="block text-sm font-semibold text-slate-700 mb-1.5">Capital Inicial (€)</label>
+                                    <input type="number" id="initialCapital" value="3000" min="0" max="5000000" step="100" oninput="calculateCompound()" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-600 focus:outline-none font-semibold text-navy-900">
+                                </div>
+
+                                <div>
+                                    <label for="monthlyContribution" class="block text-sm font-semibold text-slate-700 mb-1.5">Aportación Mensual (€)</label>
+                                    <input type="number" id="monthlyContribution" value="250" min="0" max="100000" step="25" oninput="calculateCompound()" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-600 focus:outline-none font-semibold text-navy-900">
+                                </div>
+
+                                <div>
+                                    <label for="annualRate" class="block text-sm font-semibold text-slate-700 mb-1.5">Rentabilidad Anual (%)</label>
+                                    <input type="number" id="annualRate" value="6.5" min="0" max="30" step="0.5" oninput="calculateCompound()" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-600 focus:outline-none font-semibold text-navy-900">
+                                </div>
+
+                                <div>
+                                    <label for="inflationRate" class="block text-sm font-semibold text-slate-700 mb-1.5">Inflación Anual Est. (%)</label>
+                                    <input type="number" id="inflationRate" value="2.0" min="0" max="15" step="0.5" oninput="calculateCompound()" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-600 focus:outline-none font-semibold text-navy-900">
+                                </div>
+
+                                <div>
+                                    <label for="compoundFreq" class="block text-sm font-semibold text-slate-700 mb-1.5">Capitalización</label>
+                                    <select id="compoundFreq" onchange="calculateCompound()" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-600 focus:outline-none bg-white text-slate-800 font-medium">
+                                        <option value="12" selected>Mensual (12 veces/año)</option>
+                                        <option value="1">Anual (1 vez/año)</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <label for="yearsHorizon" class="block text-sm font-semibold text-slate-700 mb-1.5">Horizonte (<span id="yearsLabel">15</span> años)</label>
+                                    <input type="range" id="yearsHorizon" value="15" min="1" max="40" oninput="document.getElementById('yearsLabel').innerText=this.value; calculateCompound()" class="w-full accent-emerald-600 mt-3">
+                                </div>
+                            </div>
+
+                            <div class="bg-slate-50 border border-slate-200 rounded-xl p-3.5 text-xs text-slate-600 leading-relaxed space-y-1">
+                                <p><strong class="text-navy-900">Supuesto de simulación:</strong> Las aportaciones periódicas se computan al inicio de cada periodo de capitalización y los rendimientos se reinvierten íntegramente antes de tributar en la base del ahorro del IRPF (19 %–28 % según tramos vigentes en el momento del reembolso).</p>
+                                <p><strong class="text-navy-900">Poder adquisitivo real:</strong> Divide el saldo final nominal entre <code>(1 + inflación)^años</code> para reflejar su equivalencia a precios actuales.</p>
+                            </div>
+                        </div>
+
+                        <!-- Resultados + Gráfico SVG -->
+                        <div class="lg:col-span-6 bg-slate-50 p-6 sm:p-8 flex flex-col justify-between space-y-5">
+                            <div class="grid sm:grid-cols-2 gap-3">
+                                <div class="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm">
+                                    <div class="text-xs text-slate-500 font-medium">Saldo Final Nominal</div>
+                                    <div id="resFinalBalance" class="font-display text-2xl sm:text-3xl font-extrabold text-emerald-700 mt-1">83.397,20 €</div>
+                                    <div class="text-[11px] text-slate-500 mt-1">Antes de impuestos (19%-28%)</div>
+                                </div>
+                                <div class="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm">
+                                    <div class="text-xs text-slate-500 font-medium">Valor Real (Ajustado Inflación)</div>
+                                    <div id="resRealBalance" class="font-display text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1">61.965,34 €</div>
+                                    <div class="text-[11px] text-slate-500 mt-1">Poder de compra equivalente hoy</div>
+                                </div>
+                            </div>
+
+                            <!-- Gráfico de Barras Apiladas SVG Nativo -->
+                            <div class="bg-white border border-slate-200 rounded-2xl p-4">
+                                <div class="flex items-center justify-between text-xs mb-2">
+                                    <span class="font-bold text-navy-900">Evolución: Capital Aportado vs. Intereses</span>
+                                    <div class="flex items-center gap-3">
+                                        <span class="flex items-center gap-1 text-slate-600"><span class="w-2.5 h-2.5 rounded-xs bg-navy-900 inline-block"></span> Aportado</span>
+                                        <span class="flex items-center gap-1 text-slate-600"><span class="w-2.5 h-2.5 rounded-xs bg-emerald-600 inline-block"></span> Intereses</span>
+                                    </div>
+                                </div>
+                                <div id="compoundChartContainer" class="w-full h-44"></div>
+                            </div>
+
+                            <div class="space-y-2 text-sm">
+                                <div class="flex justify-between items-center py-1 border-b border-slate-200/80">
+                                    <span class="text-slate-600">Total Dinero Aportado de tu bolsillo</span>
+                                    <span id="resTotalContributed" class="font-semibold text-navy-900">48.000,00 €</span>
+                                </div>
+                                <div class="flex justify-between items-center py-1 border-b border-slate-200/80">
+                                    <span class="text-slate-600">Intereses Brutos Generados</span>
+                                    <span id="resTotalInterest" class="font-semibold text-emerald-700">+ 35.397,20 €</span>
+                                </div>
+                            </div>
+
+                            <!-- Desplegable Tabla Año a Año -->
+                            <div>
+                                <button type="button" onclick="toggleCompoundTable()" id="btnToggleCompoundTable" class="w-full py-2.5 px-4 rounded-xl bg-white border border-slate-300 hover:border-navy-900 text-xs font-semibold text-navy-900 flex items-center justify-between transition">
+                                    <span>Ver tabla de evolución año a año</span>
+                                    <i data-lucide="chevron-down" class="w-4 h-4"></i>
+                                </button>
+                                <div id="compoundTableWrapper" class="hidden mt-3 max-h-56 overflow-y-auto rounded-xl border border-slate-200 bg-white">
+                                    <table class="w-full text-xs text-left border-collapse">
+                                        <thead class="bg-navy-900 text-white sticky top-0">
+                                            <tr>
+                                                <th class="p-2.5">Año</th>
+                                                <th class="p-2.5">Aportado</th>
+                                                <th class="p-2.5">Intereses</th>
+                                                <th class="p-2.5">Saldo Nominal</th>
+                                                <th class="p-2.5">Valor Real</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="compoundTableBody" class="divide-y divide-slate-100">
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CALCULADORA 3: FINIQUITO E INDEMNIZACIÓN ORIENTATIVA (CORREGIDA) -->
+                <div id="calc-panel-finiquito" role="tabpanel" aria-labelledby="tab-calc-finiquito" class="hidden bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden">
+                    <div class="grid lg:grid-cols-12">
+                        <!-- Controles -->
+                        <div class="lg:col-span-7 p-6 sm:p-8 space-y-5 border-b lg:border-b-0 lg:border-r border-slate-200">
+                            <div>
+                                <h3 class="font-display text-lg font-bold text-navy-900">Calculadora de Finiquito e Indemnización Orientativa (España)</h3>
+                                <p class="text-sm text-slate-600 mt-1">Calcula la liquidación pendiente al finalizar tu relación laboral (días del mes, vacaciones no disfrutadas, pagas extras devengadas e indemnización legal).</p>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="finGrossAnnual" class="block text-sm font-semibold text-slate-700 mb-1.5">Salario Bruto Anual (€)</label>
+                                    <input type="number" id="finGrossAnnual" value="24000" min="5000" max="500000" step="500" oninput="calculateFiniquito()" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-600 focus:outline-none font-semibold text-navy-900">
+                                </div>
+
+                                <div>
+                                    <label for="finEndReason" class="block text-sm font-semibold text-slate-700 mb-1.5">Causa de Finalización</label>
+                                    <select id="finEndReason" onchange="calculateFiniquito()" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-600 focus:outline-none bg-white text-slate-800 font-medium">
+                                        <option value="baja">Baja voluntaria / Dimisión (0 días ind.)</option>
+                                        <option value="fin_contrato">Fin de contrato temporal (12 días/año)</option>
+                                        <option value="objetivo" selected>Despido objetivo / ERE (20 días/año)</option>
+                                        <option value="improcedente">Despido improcedente (33 días/año)</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <label for="finMonthsWorked" class="block text-sm font-semibold text-slate-700 mb-1.5">Antigüedad en la empresa (Meses)</label>
+                                    <input type="number" id="finMonthsWorked" value="24" min="1" max="480" step="1" oninput="calculateFiniquito()" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-600 focus:outline-none font-semibold text-navy-900">
+                                </div>
+
+                                <div>
+                                    <label for="finDaysMonth" class="block text-sm font-semibold text-slate-700 mb-1.5">Días trabajados este mes (1-30)</label>
+                                    <input type="number" id="finDaysMonth" value="15" min="0" max="31" step="1" oninput="calculateFiniquito()" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-600 focus:outline-none font-semibold text-navy-900">
+                                </div>
+
+                                <div>
+                                    <label for="finVacationDays" class="block text-sm font-semibold text-slate-700 mb-1.5">Días de vacaciones no disfrutados</label>
+                                    <input type="number" id="finVacationDays" value="8" min="0" max="45" step="0.5" oninput="calculateFiniquito()" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-600 focus:outline-none font-semibold text-navy-900">
+                                </div>
+
+                                <div>
+                                    <label for="finExtraPay" class="block text-sm font-semibold text-slate-700 mb-1.5">Pagas Extraordinarias</label>
+                                    <select id="finExtraPay" onchange="toggleExtraPayMonths(); calculateFiniquito();" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-600 focus:outline-none bg-white text-slate-800 font-medium">
+                                        <option value="prorrateadas">Ya prorrateadas en 12 pagas (0 €)</option>
+                                        <option value="no_prorrateadas" selected>No prorrateadas (14 pagas, devengo semestral)</option>
+                                    </select>
+                                </div>
+
+                                <!-- Selector explícito de meses devengados de paga extra -->
+                                <div id="finExtraMonthsGroup" class="sm:col-span-2 bg-slate-50 border border-slate-200 rounded-xl p-3.5">
+                                    <label for="finExtraMonthsAccrued" class="block text-xs font-semibold text-navy-900 mb-1.5">
+                                        Meses devengados desde el último cobro de paga extra (0 a 6 meses en devengo semestral)
+                                    </label>
+                                    <div class="flex items-center gap-4">
+                                        <input type="range" id="finExtraMonthsAccrued" value="3" min="0" max="6" step="0.5" oninput="document.getElementById('finExtraMonthsLabel').innerText = this.value + ' meses'; calculateFiniquito();" class="flex-grow accent-emerald-600">
+                                        <span id="finExtraMonthsLabel" class="text-xs font-bold text-emerald-700 bg-white border border-slate-200 px-2.5 py-1 rounded-lg shrink-0">3 meses</span>
+                                    </div>
+                                    <p class="text-[11px] text-slate-500 mt-1">Nota: Si tu convenio establece devengo anual (12 meses) en lugar de semestral (6 meses), ajusta la proporción o consulta el ejemplo resuelto en la guía.</p>
+                                </div>
+                            </div>
+
+                            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 text-xs text-slate-600 leading-relaxed space-y-1">
+                                <p><strong class="text-navy-900">Metodología y fuentes legales:</strong> El salario diario regulador se calcula dividiendo el bruto anual entre 365 días (366 en bisiesto), conforme a la jurisprudencia del Tribunal Supremo y los arts. 49, 53 y 56 del Estatuto de los Trabajadores. Los conceptos salariales del finiquito (días trabajados, vacaciones y pagas extras) cotizan a la Seguridad Social y tributan en IRPF; la indemnización por despido está exenta de IRPF hasta el límite legal del art. 7.e) LIRPF.</p>
+                                <p class="text-slate-500"><em>Limitación:</em> Para contratos indefinidos firmados antes del 12 de febrero de 2012, el despido improcedente aplica un tramo mixto (45 días/año hasta esa fecha y 33 días/año posterior).</p>
+                            </div>
+                        </div>
+
+                        <!-- Resultados -->
+                        <div class="lg:col-span-5 bg-slate-50 p-6 sm:p-8 flex flex-col justify-between">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Liquidación Bruta Estimada</span>
+                                <div class="mt-3 bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+                                    <div class="text-sm text-slate-600">Total Finiquito + Indemnización (Bruto)</div>
+                                    <div id="resFinTotal" class="font-display text-3xl sm:text-4xl font-extrabold text-emerald-700 mt-1">4.734,25 €</div>
+                                    <div class="text-xs text-slate-500 mt-2 pt-2 border-t border-slate-100 flex justify-between">
+                                        <span>Salario diario regulador:</span>
+                                        <strong id="resFinDailyRate" class="text-navy-900">65,75 € / día</strong>
+                                    </div>
+                                </div>
+
+                                <div class="mt-5 space-y-2.5 text-sm">
+                                    <div class="flex justify-between items-center py-1.5 border-b border-slate-200/80">
+                                        <span class="text-slate-600">Salario días trabajados del mes</span>
+                                        <span id="resFinMonthSalary" class="font-semibold text-navy-900">986,30 €</span>
+                                    </div>
+                                    <div class="flex justify-between items-center py-1.5 border-b border-slate-200/80">
+                                        <span class="text-slate-600">Vacaciones pendientes de disfrutar</span>
+                                        <span id="resFinVacations" class="font-semibold text-navy-900">526,03 €</span>
+                                    </div>
+                                    <div class="flex justify-between items-center py-1.5 border-b border-slate-200/80">
+                                        <span class="text-slate-600">Parte proporcional pagas extras</span>
+                                        <span id="resFinExtras" class="font-semibold text-navy-900">857,14 €</span>
+                                    </div>
+                                    <div class="flex justify-between items-center py-1.5 border-b border-slate-200/80">
+                                        <span class="text-slate-600">Indemnización legal estimada</span>
+                                        <span id="resFinIndemnity" class="font-semibold text-emerald-700">2.630,14 €</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mt-6 pt-4 border-t border-slate-200 flex items-center justify-between text-xs text-slate-600">
+                                <span>¿Vas a firmar el finiquito?</span>
+                                <a href="/guias/calcular-finiquito/" onclick="openArticle('calcular-finiquito', event)" class="text-emerald-700 font-semibold hover:underline">Ver guía y ejemplo resuelto →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ========================================================= -->
+            <!-- SECCIÓN DE ARTÍCULOS Y GUÍAS PRÁCTICAS (7 GUÍAS)          -->
+            <!-- ========================================================= -->
+            <section id="guias-section" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 pb-16">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8 border-b border-slate-200 pb-5">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Biblioteca Editorial Verificada</span>
+                        <h2 id="guidesSectionTitle" class="font-display text-2xl sm:text-3xl font-bold text-navy-900 mt-1">Guías Prácticas de Trámites y Finanzas</h2>
+                    </div>
+                    <!-- Filtros rápidos de categoría -->
+                    <div class="flex flex-wrap gap-2">
+                        <button onclick="filterCategory('todos')" data-cat="todos" class="cat-pill px-3.5 py-1.5 rounded-full text-xs font-semibold bg-navy-900 text-white transition">
+                            Todas (7)
+                        </button>
+                        <button onclick="filterCategory('Trámites y Ayudas')" data-cat="Trámites y Ayudas" class="cat-pill px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white border border-slate-300 text-slate-700 hover:border-navy-900 transition">
+                            Trámites y Ayudas (4)
+                        </button>
+                        <button onclick="filterCategory('Finanzas Personales')" data-cat="Finanzas Personales" class="cat-pill px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white border border-slate-300 text-slate-700 hover:border-navy-900 transition">
+                            Finanzas Personales (3)
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Grid Principal + Sidebar Editorial -->
+                <div class="grid lg:grid-cols-12 gap-8 items-start">
+                    <!-- Listado de Artículos -->
+                    <div id="articlesGrid" class="lg:col-span-8 grid sm:grid-cols-2 gap-6">
+                        <!-- Renderizado dinámicamente mediante JS -->
+                    </div>
+
+                    <!-- Barra Lateral Editorial -->
+                    <aside class="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
+                        <!-- Directorio de Sedes Oficiales -->
+                        <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
+                            <h3 class="font-display font-bold text-base text-navy-900 flex items-center gap-2 mb-3">
+                                <i data-lucide="external-link" class="w-4 h-4 text-emerald-600"></i>
+                                Sedes Oficiales Directas
+                            </h3>
+                            <p class="text-xs text-slate-600 mb-4 leading-relaxed">
+                                Accede siempre a los portales oficiales del Estado para presentar solicitudes o verificar normativa:
+                            </p>
+                            <ul class="space-y-2.5 text-sm">
+                                <li>
+                                    <a href="https://sede.agenciatributaria.gob.es/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-800 font-medium transition">
+                                        <span>Sede Agencia Tributaria (AEAT)</span>
+                                        <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-500"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://sede.seg-social.gob.es/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-800 font-medium transition">
+                                        <span>Sede Seguridad Social</span>
+                                        <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-500"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://sede.sepe.gob.es/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-800 font-medium transition">
+                                        <span>Sede Electrónica del SEPE</span>
+                                        <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-500"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.boe.es/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-800 font-medium transition">
+                                        <span>Boletín Oficial del Estado (BOE)</span>
+                                        <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-500"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Caja de Compromiso Editorial -->
+                        <div class="bg-slate-100 border border-slate-200 rounded-2xl p-6 space-y-2.5">
+                            <h3 class="font-display font-bold text-sm text-navy-900">Metodología y Revisión</h3>
+                            <p class="text-xs text-slate-600 leading-relaxed">
+                                Cada guía indica su fecha de última revisión editorial y enlaza directamente a los boletines y sedes oficiales consultadas.
+                            </p>
+                            <a href="/sobre-nosotros/" onclick="navigateTo('/sobre-nosotros/', event)" class="inline-block text-xs font-semibold text-emerald-700 hover:underline pt-1">
+                                Conocer al equipo editorial →
+                            </a>
+                        </div>
+                    </aside>
+                </div>
+            </section>
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- VISTA 2: LECTURA DE ARTÍCULO COMPLETO (E-E-A-T + FAQ)     -->
+        <!-- ========================================================= -->
+        <div id="view-articulo" class="view-section hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+            <!-- Migas de pan (Breadcrumbs) -->
+            <nav aria-label="Ruta de navegación" class="flex items-center gap-2 text-xs text-slate-600 mb-6">
+                <a href="/" onclick="navigateTo('/', event)" class="hover:text-navy-900 font-medium">Inicio</a>
+                <span>/</span>
+                <span id="artBreadcrumbCat" class="text-slate-600">Categoría</span>
+                <span>/</span>
+                <span id="artBreadcrumbTitle" class="text-navy-900 font-semibold truncate max-w-[200px] sm:max-w-md">Título</span>
+            </nav>
+
+            <div class="grid lg:grid-cols-12 gap-8 items-start">
+                <!-- Cuerpo del Artículo -->
+                <article class="lg:col-span-8 bg-white border border-slate-200 rounded-2xl p-6 sm:p-10 shadow-sm">
+                    <div class="flex flex-wrap items-center gap-3 mb-4">
+                        <span id="artCategoryBadge" class="px-3 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                            Categoría
+                        </span>
+                        <span class="text-xs text-slate-600 flex items-center gap-1">
+                            <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
+                            Última revisión editorial: <strong id="artDate" class="font-semibold text-slate-800">Diciembre 2026</strong>
+                        </span>
+                        <span class="text-xs text-slate-600 flex items-center gap-1">
+                            <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                            <span id="artReadTime">8 min lectura</span>
+                        </span>
+                    </div>
+
+                    <h1 id="artTitle" class="font-display text-2xl sm:text-4xl font-extrabold text-navy-900 leading-tight mb-4">
+                        Título del Artículo
+                    </h1>
+
+                    <p id="artSummary" class="text-base sm:text-lg text-slate-700 leading-relaxed border-l-4 border-emerald-600 pl-4 py-1.5 bg-slate-50 rounded-r-xl mb-6">
+                        Resumen introductorio del artículo.
+                    </p>
+
+                    <!-- Caja de Autoría Verificable (E-E-A-T Google) -->
+                    <div class="flex items-center justify-between flex-wrap gap-4 py-3.5 px-4 bg-slate-50 rounded-xl border border-slate-200 mb-6 text-xs">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-navy-900 text-white flex items-center justify-center font-bold shrink-0">
+                                TC
+                            </div>
+                            <div>
+                                <div class="font-bold text-navy-900" id="artAuthor">Redacción Editorial TrámiteClaro</div>
+                                <div class="text-slate-600">
+                                    Revisado conforme a normativa oficial · <a href="/sobre-nosotros/" onclick="navigateTo('/sobre-nosotros/', event)" class="text-emerald-700 font-semibold hover:underline">Conoce nuestra metodología editorial</a>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="/" onclick="navigateTo('/', event)" class="text-emerald-700 font-semibold hover:underline flex items-center gap-1">
+                            <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i> Todas las guías
+                        </a>
+                    </div>
+
+                    <!-- Tabla de Contenidos Clicable -->
+                    <nav aria-label="Tabla de contenidos del artículo" class="bg-slate-50 border border-slate-200 rounded-xl p-4 sm:p-5 mb-6">
+                        <span class="font-display font-bold text-xs uppercase tracking-wider text-navy-900 block mb-2.5">Contenido de esta guía</span>
+                        <ul id="artTocList" class="space-y-1.5 text-sm text-emerald-700 font-medium">
+                            <!-- Generada dinámicamente desde los H2 del artículo -->
+                        </ul>
+                    </nav>
+
+                    <!-- Contenido HTML Extenso del Artículo -->
+                    <div id="artBody" class="prose-article">
+                        <!-- Inyectado dinámicamente -->
+                    </div>
+
+                    <!-- Sección de Preguntas Frecuentes (FAQ en Acordeón + Schema FAQPage) -->
+                    <section class="mt-10 pt-8 border-t border-slate-200">
+                        <h2 class="font-display text-xl sm:text-2xl font-bold text-navy-900 mb-4 flex items-center gap-2">
+                            <i data-lucide="help-circle" class="w-5 h-5 text-emerald-600"></i>
+                            Preguntas Frecuentes (FAQ)
+                        </h2>
+                        <div id="artFaqContainer" class="space-y-3">
+                            <!-- Inyectado dinámicamente -->
+                        </div>
+                    </section>
+
+                    <!-- Caja de Fuentes Oficiales Consultadas -->
+                    <div class="mt-10 p-5 bg-navy-900/5 border border-navy-900/15 rounded-2xl">
+                        <h3 class="font-display font-bold text-sm text-navy-900 flex items-center gap-2 mb-3">
+                            <i data-lucide="book-open-check" class="w-4 h-4 text-emerald-600"></i>
+                            Fuentes Oficiales y Normativa Consultada
+                        </h3>
+                        <ul id="artSources" class="space-y-2 text-xs text-slate-700 list-disc pl-5">
+                            <!-- Inyectado dinámicamente con enlaces reales -->
+                        </ul>
+                    </div>
+
+                    <!-- Aviso Legal YMYL al pie del artículo -->
+                    <p class="mt-6 text-xs text-slate-500 leading-relaxed bg-slate-50 p-4 rounded-xl border border-slate-200/80">
+                        <strong>Aviso editorial YMYL:</strong> Este artículo tiene carácter estrictamente divulgativo y educativo. Aunque revisamos periódicamente los requisitos y cuantías oficiales vigentes en España, cada expediente personal o laboral puede presentar particularidades. Consulta siempre la sede electrónica del organismo competente o un profesional colegiado antes de adoptar decisiones vinculantes.
+                    </p>
+                </article>
+
+                <!-- Sidebar del Artículo -->
+                <aside class="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
+                    <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
+                        <h3 class="font-display font-bold text-base text-navy-900 mb-4">Otras guías relacionadas</h3>
+                        <div id="relatedArticlesList" class="space-y-3">
+                            <!-- Inyectado dinámicamente -->
+                        </div>
+                    </div>
+
+                    <div class="bg-navy-900 text-white rounded-2xl p-6 space-y-3">
+                        <h3 class="font-display font-bold text-base">Calculadoras Prácticas</h3>
+                        <p class="text-xs text-slate-300 leading-relaxed">
+                            Comprueba tu salario neto estimado, simula el ahorro a largo plazo o calcula tu liquidación de finiquito.
+                        </p>
+                        <a href="/#calculadoras-section" onclick="scrollToCalculators(event)" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold transition">
+                            <i data-lucide="calculator" class="w-4 h-4"></i> Ir a las calculadoras
+                        </a>
+                    </div>
+                </aside>
+            </div>
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- VISTA 3: PÁGINAS LEGALES Y CORPORATIVAS                   -->
+        <!-- ========================================================= -->
+
+        <!-- SOBRE NOSOTROS -->
+        <div id="view-sobre-nosotros" class="view-section hidden max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-10 shadow-sm prose-article">
+                <a href="/" onclick="navigateTo('/', event)" class="text-xs font-semibold text-emerald-700 hover:underline mb-4 inline-flex items-center gap-1">
+                    <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i> Volver al inicio
+                </a>
+                <h1 class="font-display text-3xl font-extrabold text-navy-900 mb-4">Sobre Nosotros y Metodología Editorial</h1>
+                <p class="text-lg text-slate-700">
+                    <strong>TrámiteClaro</strong> es un portal editorial independiente dedicado a simplificar la educación financiera básica y los procedimientos administrativos más habituales para ciudadanos y trabajadores en España.
+                </p>
+                <h2>Nuestra Misión Editorial</h2>
+                <p>
+                    Acceder a una prestación pública, entender cada concepto de una nómina o liquidación de finiquito o realizar una gestión electrónica ante la Administración suele resultar complejo debido al lenguaje jurídico de los boletines oficiales. Nuestro objetivo es traducir esa normativa en guías prácticas, estructuradas y verificables.
+                </p>
+                <h2>Estándares de Calidad y Rigor (E-E-A-T)</h2>
+                <ul>
+                    <li><strong>Fuentes primarias oficiales:</strong> Todos nuestros artículos y calculadoras se elaboran tomando como referencia textos legales y portales oficiales (Boletín Oficial del Estado, Agencia Estatal de Administración Tributaria, Seguridad Social, SEPE y Banco de España).</li>
+                    <li><strong>Independencia editorial:</strong> Nuestro contenido divulgativo no está patrocinado ni condicionado por entidades bancarias ni despachos privados.</li>
+                    <li><strong>Revisión periódica:</strong> Indicamos visiblemente en cada publicación la fecha de última revisión editorial para reflejar cambios en salarios mínimos, bases de cotización, tramos de IRPF o plazos administrativos.</li>
+                </ul>
+                <h2>Equipo de Redacción y Titularidad</h2>
+                <p>
+                    Los contenidos son redactados y revisados por un equipo especializado en divulgación económica, relaciones laborales y administración electrónica con sede en España:
+                </p>
+                <ul>
+                    <li><strong>Carlos Mendoza (Redacción Financiera):</strong> Especialista en planificación financiera personal, fiscalidad básica del ahorro y presupuestos familiares.</li>
+                    <li><strong>Elena Navarro (Administración Electrónica y Laboral):</strong> Especialista en procedimientos ante la Seguridad Social, SEPE, certificados digitales y normativa laboral básica.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- CONTACTO (OPERATIVO SIN SIMULACIONES FALSAS) -->
+        <div id="view-contacto" class="view-section hidden max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-10 shadow-sm">
+                <a href="/" onclick="navigateTo('/', event)" class="text-xs font-semibold text-emerald-700 hover:underline mb-4 inline-flex items-center gap-1">
+                    <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i> Volver al inicio
+                </a>
+                <h1 class="font-display text-3xl font-extrabold text-navy-900 mb-2">Contacto</h1>
+                <p class="text-slate-600 mb-8">
+                    ¿Has detectado algún cambio normativo que debamos actualizar, tienes sugerencias para una nueva calculadora o deseas realizar una consulta editorial? Puedes escribirnos directamente por correo electrónico o preparar tu mensaje desde el siguiente formulario.
+                </p>
+
+                <div class="grid md:grid-cols-12 gap-8">
+                    <form id="contactForm" onsubmit="handleContactSubmit(event)" class="md:col-span-7 space-y-4">
+                        <div>
+                            <label for="contactName" class="block text-sm font-semibold text-slate-700 mb-1">Nombre completo *</label>
+                            <input type="text" id="contactName" required placeholder="Ej. Laura Martínez" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-600 focus:outline-none text-sm">
+                        </div>
+                        <div>
+                            <label for="contactEmail" class="block text-sm font-semibold text-slate-700 mb-1">Tu correo electrónico *</label>
+                            <input type="email" id="contactEmail" required placeholder="tu@correo.com" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-600 focus:outline-none text-sm">
+                        </div>
+                        <div>
+                            <label for="contactSubject" class="block text-sm font-semibold text-slate-700 mb-1">Motivo de consulta</label>
+                            <select id="contactSubject" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-600 focus:outline-none text-sm bg-white">
+                                <option>Sugerencia de nueva guía o calculadora</option>
+                                <option>Aviso de actualización normativa</option>
+                                <option>Consulta general / Prensa</option>
+                                <option>Privacidad y Protección de Datos</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="contactMessage" class="block text-sm font-semibold text-slate-700 mb-1">Mensaje *</label>
+                            <textarea id="contactMessage" rows="4" required placeholder="Escribe aquí tu mensaje..." class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-600 focus:outline-none text-sm"></textarea>
+                        </div>
+                        <div class="flex items-start gap-2.5">
+                            <input type="checkbox" id="contactPrivacy" required class="mt-1 accent-emerald-600">
+                            <label for="contactPrivacy" class="text-xs text-slate-600">
+                                He leído y acepto la <a href="/privacidad/" onclick="navigateTo('/privacidad/', event)" class="text-emerald-700 underline font-medium">Política de Privacidad</a> para el tratamiento de mi consulta.
+                            </label>
+                        </div>
+                        <button type="submit" class="px-6 py-3 rounded-xl bg-navy-900 hover:bg-emerald-600 text-white font-semibold text-sm transition shadow-sm inline-flex items-center gap-2">
+                            <i data-lucide="send" class="w-4 h-4"></i>
+                            Abrir en mi programa de correo
+                        </button>
+                        <p class="text-xs text-slate-500">
+                            Al pulsar el botón se abrirá tu aplicación de correo predeterminada con el destinatario y el texto ya preparados para que confirmes el envío real.
+                        </p>
+                    </form>
+
+                    <div class="md:col-span-5 bg-slate-50 border border-slate-200 rounded-2xl p-6 space-y-5 h-fit">
+                        <h3 class="font-display font-bold text-navy-900">Correo Directo de Redacción</h3>
+                        <div class="space-y-3 text-sm text-slate-600">
+                            <div class="p-3 bg-white border border-slate-200 rounded-xl space-y-2">
+                                <span class="text-xs font-semibold text-slate-500 block">Dirección operativa:</span>
+                                <a href="mailto:redaccion@tramiteclaro.es" class="font-bold text-emerald-700 hover:underline block break-all">redaccion@tramiteclaro.es</a>
+                                <button type="button" onclick="copyEditorialEmail()" id="btnCopyEmail" class="text-xs px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-navy-900 font-semibold transition">
+                                    Copiar dirección de correo
+                                </button>
+                            </div>
+                            <p class="flex items-start gap-2.5">
+                                <i data-lucide="map-pin" class="w-4 h-4 text-emerald-600 mt-1 shrink-0"></i>
+                                <span><strong>Ubicación editorial:</strong><br>España</span>
+                            </p>
+                            <p class="flex items-start gap-2.5">
+                                <i data-lucide="info" class="w-4 h-4 text-emerald-600 mt-1 shrink-0"></i>
+                                <span><strong>Importante:</strong> No realizamos trámites particulares en nombre de terceros ni ofrecemos asesoramiento fiscal o jurídico personalizado por correo electrónico.</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- POLÍTICA DE PRIVACIDAD (ALINEADA CON EL ESTADO ACTUAL SIN ADSENSE ACTIVO) -->
+        <div id="view-privacidad" class="view-section hidden max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-10 shadow-sm prose-article">
+                <a href="/" onclick="navigateTo('/', event)" class="text-xs font-semibold text-emerald-700 hover:underline mb-4 inline-flex items-center gap-1">
+                    <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i> Volver al inicio
+                </a>
+                <h1 class="font-display text-3xl font-extrabold text-navy-900 mb-2">Política de Privacidad</h1>
+                <p class="text-xs text-slate-500 mb-6">Última actualización: Diciembre de 2026 · Cumplimiento RGPD (UE) 2016/679 y LOPDGDD 3/2018</p>
+
+                <h2>1. Responsable del Tratamiento</h2>
+                <p>
+                    El responsable del tratamiento de los datos recabados a través de este sitio web es <strong>TrámiteClaro Editorial</strong>, con correo electrónico de contacto <code>redaccion@tramiteclaro.es</code>.
+                </p>
+
+                <h2>2. Datos Tratados y Finalidad</h2>
+                <ul>
+                    <li><strong>Uso de las calculadoras y navegación:</strong> Las calculadoras de sueldo neto, interés compuesto y finiquito se ejecutan íntegramente en el navegador del usuario. Ningún importe salarial, familiar o laboral introducido en ellas se transmite ni almacena en servidores externos.</li>
+                    <li><strong>Atención de consultas por correo electrónico:</strong> Cuando nos escribes voluntariamente a nuestra dirección de contacto, tratamos tu dirección de correo y el contenido del mensaje únicamente para responder a tu consulta (base jurídica: consentimiento del interesado, art. 6.1.a RGPD).</li>
+                    <li><strong>Registros técnicos del alojamiento web:</strong> El proveedor de alojamiento web (Netlify) puede registrar temporalmente direcciones IP y metadatos técnicos de conexión por motivos estrictos de seguridad y disponibilidad del servicio.</li>
+                </ul>
+
+                <h2>3. Publicidad y Servicios de Terceros</h2>
+                <p>
+                    Actualmente este sitio web <strong>no tiene activos bloques publicitarios ni cookies de seguimiento comercial</strong>. En caso de incorporar en el futuro el servicio de publicidad <strong>Google AdSense</strong> (Google Ireland Limited), se habilitará previamente una plataforma de gestión del consentimiento (CMP) certificada por Google e integrada con el Marco de Transparencia y Consentimiento (TCF v2.2 de IAB) para los usuarios del Espacio Económico Europeo, Reino Unido y Suiza, actualizando esta política con carácter previo a la activación de cualquier anuncio.
+                </p>
+
+                <h2>4. Conservación y Derechos de los Usuarios</h2>
+                <p>
+                    Los correos electrónicos recibidos se conservarán únicamente durante el tiempo necesario para gestionar y responder la solicitud. Puede ejercer sus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a <code>redaccion@tramiteclaro.es</code>, así como presentar una reclamación ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es/" target="_blank" rel="noopener noreferrer" class="text-emerald-700 underline">www.aepd.es</a>).
+                </p>
+            </div>
+        </div>
+
+        <!-- AVISO LEGAL -->
+        <div id="view-aviso-legal" class="view-section hidden max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-10 shadow-sm prose-article">
+                <a href="/" onclick="navigateTo('/', event)" class="text-xs font-semibold text-emerald-700 hover:underline mb-4 inline-flex items-center gap-1">
+                    <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i> Volver al inicio
+                </a>
+                <h1 class="font-display text-3xl font-extrabold text-navy-900 mb-2">Aviso Legal y Condiciones de Uso</h1>
+                <p class="text-xs text-slate-500 mb-6">En cumplimiento del artículo 10 de la Ley 34/2002 (LSSI-CE)</p>
+
+                <h2>1. Datos Identificativos</h2>
+                <p>
+                    El presente sitio web <strong>TrámiteClaro</strong> tiene carácter divulgativo e informativo. Para cualquier comunicación formal puede dirigirse al correo electrónico <code>redaccion@tramiteclaro.es</code>.
+                </p>
+
+                <h2>2. Exención de Responsabilidad Profesional</h2>
+                <p>
+                    Los contenidos, guías, tablas y calculadoras ofrecidos en este portal tienen una finalidad estrictamente informativa y educativa. <strong>No constituyen asesoramiento jurídico, fiscal, laboral ni financiero profesional.</strong> Aunque realizamos esfuerzos razonables para mantener la información actualizada según el Boletín Oficial del Estado y organismos públicos, no garantizamos la ausencia de errores u omisiones ante cambios legislativos recientes.
+                </p>
+
+                <h2>3. Propiedad Intelectual</h2>
+                <p>
+                    Todos los textos, estructura, código fuente de las calculadoras y diseño gráfico son propiedad del titular del sitio web o se utilizan bajo licencia, quedando prohibida su reproducción total o parcial con fines comerciales sin autorización expresa.
+                </p>
+            </div>
+        </div>
+
+        <!-- POLÍTICA DE COOKIES (ALINEADA CON EL ESTADO ACTUAL) -->
+        <div id="view-cookies" class="view-section hidden max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-10 shadow-sm prose-article">
+                <a href="/" onclick="navigateTo('/', event)" class="text-xs font-semibold text-emerald-700 hover:underline mb-4 inline-flex items-center gap-1">
+                    <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i> Volver al inicio
+                </a>
+                <h1 class="font-display text-3xl font-extrabold text-navy-900 mb-2">Política de Cookies</h1>
+                <p class="text-xs text-slate-500 mb-6">Información sobre el uso de dispositivos de almacenamiento y recuperación de datos (art. 22.2 LSSI-CE y Guía AEPD)</p>
+
+                <h2>Situación actual de cookies en este sitio</h2>
+                <p>
+                    En su configuración actual, <strong>TrámiteClaro no instala cookies publicitarias ni cookies de perfilado de terceros</strong>. Únicamente emplea tecnologías técnicas estrictamente necesarias para mostrar las páginas y ejecutar las calculadoras en el navegador del usuario, exentas del deber de consentimiento previo conforme al artículo 22.2 de la Ley 34/2002 (LSSI-CE).
+                </p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Categoría</th>
+                            <th>Estado actual</th>
+                            <th>Finalidad</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Técnicas / Necesarias</strong></td>
+                            <td>Activas</td>
+                            <td>Permiten la carga segura de la web, el enrutamiento de guías y el funcionamiento local de las calculadoras.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Analíticas y Publicitarias</strong></td>
+                            <td>Inactivas</td>
+                            <td>No instaladas actualmente. Si se habilita Google AdSense en el futuro, se solicitará consentimiento previo mediante un CMP certificado TCF v2.2.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- ========================================================= -->
+    <!-- PIE DE PÁGINA (FOOTER COMPLETO CON ENLACES LEGALES)        -->
+    <!-- ========================================================= -->
+    <footer class="bg-navy-950 text-slate-300 border-t border-slate-800 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-slate-800">
+                <!-- Columna 1: Marca -->
+                <div class="space-y-3">
+                    <div class="flex items-center gap-2">
+                        <div class="w-8 h-8 rounded-lg bg-emerald-600 flex items-center justify-center text-white">
+                            <i data-lucide="landmark" class="w-4 h-4"></i>
+                        </div>
+                        <span class="font-display font-extrabold text-lg text-white">Trámite<span class="text-emerald-400">Claro</span></span>
+                    </div>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Portal divulgativo de finanzas personales, calculadoras prácticas y guías paso a paso sobre trámites administrativos en España. Contenido claro y basado en fuentes oficiales.
+                    </p>
+                </div>
+
+                <!-- Columna 2: Secciones y Calculadoras -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-sm mb-3">Secciones y Herramientas</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li><a href="/categoria/tramites/" onclick="filterCategory('Trámites y Ayudas', event)" class="hover:text-emerald-400 transition">Trámites y Ayudas Públicas</a></li>
+                        <li><a href="/categoria/finanzas/" onclick="filterCategory('Finanzas Personales', event)" class="hover:text-emerald-400 transition">Finanzas Personales y Ahorro</a></li>
+                        <li><a href="/#calculadoras-section" onclick="scrollToCalculators(event); switchCalcTab('neto')" class="hover:text-emerald-400 transition">Calculadora de Sueldo Neto</a></li>
+                        <li><a href="/#calculadoras-section" onclick="scrollToCalculators(event); switchCalcTab('compuesto')" class="hover:text-emerald-400 transition">Simulador de Interés Compuesto</a></li>
+                        <li><a href="/#calculadoras-section" onclick="scrollToCalculators(event); switchCalcTab('finiquito')" class="hover:text-emerald-400 transition">Calculadora de Finiquito</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3: Transparencia -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-sm mb-3">Información Editorial</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li><a href="/sobre-nosotros/" onclick="navigateTo('/sobre-nosotros/', event)" class="hover:text-emerald-400 transition">Sobre Nosotros y Metodología</a></li>
+                        <li><a href="/contacto/" onclick="navigateTo('/contacto/', event)" class="hover:text-emerald-400 transition">Contacto y Sugerencias</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 4: Textos Legales -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-sm mb-3">Aviso Legal y Privacidad</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li><a href="/privacidad/" onclick="navigateTo('/privacidad/', event)" class="hover:text-emerald-400 transition">Política de Privacidad</a></li>
+                        <li><a href="/aviso-legal/" onclick="navigateTo('/aviso-legal/', event)" class="hover:text-emerald-400 transition">Aviso Legal</a></li>
+                        <li><a href="/cookies/" onclick="navigateTo('/cookies/', event)" class="hover:text-emerald-400 transition">Política de Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400">
+                <p>© 2026 TrámiteClaro. Todos los derechos reservados. Contenido meramente divulgativo.</p>
+                <p class="text-slate-400">Fuentes oficiales: AEAT · Seguridad Social · SEPE · BOE</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========================================================= -->
+    <!-- LÓGICA JAVASCRIPT (ARTÍCULOS, CALCULADORAS, HISTORY API)  -->
+    <!-- ========================================================= -->
+    <script>
+        const ARTICLES = [
+            {
+                id: 'sueldo-neto-irpf',
+                category: 'Finanzas Personales',
+                tags: ['Nómina', 'IRPF', 'Seguridad Social', 'Salario'],
+                title: 'Cómo calcular tu sueldo neto a partir del bruto y entender los tramos del IRPF',
+                summary: 'Guía completa para descifrar cada concepto de tu nómina en España: cotizaciones sociales del trabajador (6,50 % en 2026), reducción por rendimientos del trabajo, retenciones progresivas por tramos y ejemplo numérico resuelto.',
+                date: 'Diciembre 2026',
+                readTime: '9 min lectura',
+                author: 'Carlos Mendoza · Redacción Financiera',
+                sources: [
+                    { label: 'Agencia Estatal de Administración Tributaria (AEAT) — Cálculo de retenciones del trabajo personal', url: 'https://sede.agenciatributaria.gob.es/' },
+                    { label: 'Tesorería General de la Seguridad Social (TGSS) — Bases y tipos de cotización vigentes', url: 'https://www.seg-social.es/' },
+                    { label: 'Ley 35/2006 del Impuesto sobre la Renta de las Personas Físicas (arts. 19, 20 y 63 - BOE)', url: 'https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764' },
+                    { label: 'Real Decreto Legislativo 8/2015 — Disposición Transitoria 43ª LGSS (MEI 2026)', url: 'https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724' }
+                ],
+                faqs: [
+                    {
+                        q: '¿Si me suben el sueldo y salto de tramo de IRPF cobraré menos dinero neto?',
+                        a: 'No. En España el IRPF funciona de manera progresiva por escalones. El porcentaje más alto del nuevo tramo se aplica exclusivamente a los euros que superan el límite del tramo anterior, nunca a la totalidad de tu salario. Un aumento de sueldo bruto siempre implica mayor sueldo neto anual.'
+                    },
+                    {
+                        q: '¿Por qué me retienen muy poco IRPF durante los primeros meses en una empresa nueva?',
+                        a: 'Cuando empiezas un contrato a mitad de año, la empresa calcula la retención tomando únicamente lo que vas a percibir en esa compañía hasta el 31 de diciembre. Si tuviste otro pagador ese mismo año, es recomendable solicitar voluntariamente un ajuste al alza en tu retención para evitar que la declaración de la Renta salga a pagar.'
+                    },
+                    {
+                        q: '¿Se gana más dinero al año cobrando en 12 pagas o en 14 pagas?',
+                        a: 'Exactamente lo mismo. El salario bruto anual y el salario neto anual son idénticos. En 12 pagas las dos pagas extraordinarias (verano y Navidad) se reparten mes a mes en tu nómina ordinaria, mientras que en 14 pagas cobras una mensualidad base menor a cambio de percibir dos ingresos dobles al año.'
+                    }
+                ],
+                body: `
+                    <p>Negociar una oferta laboral en España se realiza habitualmente expresando el salario en términos <strong>brutos anuales</strong>, pero el importe que realmente ingresa en tu cuenta corriente cada mes es el <strong>salario neto</strong>. Comprender cómo se transforma una cifra en otra te permite planificar tu presupuesto doméstico y detectar posibles errores en tu recibo de salarios.</p>
+
+                    <div class="callout-box callout-info">
+                        <strong>Idea clave:</strong> El salario bruto es el coste salarial pactado antes de impuestos y cotizaciones del trabajador. Para obtener el neto debes restar dos bloques: tu aportación a la Seguridad Social (6,50 % en contrato indefinido en 2026) y la retención a cuenta del IRPF.
+                    </div>
+
+                    <h2>1. Cotizaciones a la Seguridad Social del trabajador en 2026</h2>
+                    <p>El primer descuento que aparece en la parte inferior de tu nómina corresponde a tus cotizaciones sociales obligatorias, que financian tu cobertura sanitaria, bajas por incapacidad temporal, prestación por desempleo y futura pensión de jubilación. Para un contrato indefinido ordinario en 2026, el porcentaje total es del <strong>6,50 %</strong> sobre la base de cotización (hasta la base máxima anual vigente):</p>
+                    <ul>
+                        <li><strong>Contingencias comunes (4,70 %):</strong> Cubre enfermedad común, accidente no laboral, maternidad/paternidad y jubilación.</li>
+                        <li><strong>Desempleo (1,55 % indefinidos / 1,60 % temporales):</strong> Financia el derecho a cobrar el paro en caso de pérdida involuntaria del empleo.</li>
+                        <li><strong>Formación profesional (0,10 %):</strong> Destinado a programas de formación continua para trabajadores.</li>
+                        <li><strong>Mecanismo de Equidad Intergeneracional - MEI (0,15 % en 2026):</strong> Conforme a la disposición transitoria cuadragésima tercera de la Ley General de la Seguridad Social, en 2026 la cotización total del MEI alcanza el 0,90 %, correspondiendo un 0,75 % a la empresa y un 0,15 % al trabajador.</li>
+                    </ul>
+
+                    <h2>2. Cómo funcionan realmente los tramos progresivos del IRPF</h2>
+                    <p>El Impuesto sobre la Renta de las Personas Físicas (IRPF) es un tributo personal y progresivo. Antes de aplicar los tipos impositivos, la normativa permite restar las cotizaciones sociales pagadas, <strong>2.000 euros</strong> en concepto de otros gastos deducibles generales (art. 19.2.f LIRPF) y, en el caso de rentas del trabajo bajas o medias, la <strong>reducción por obtención de rendimientos del trabajo</strong> (artículo 20 de la Ley del IRPF).</p>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Base Liquidable Anual</th>
+                                <th>Tipo Agregado Ref. (Estatal + Aut.)</th>
+                                <th>Cómo se aplica en la práctica</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Hasta 12.450 €</td>
+                                <td>19,0 %</td>
+                                <td>Se aplica únicamente a los primeros 12.450 € sujetos a gravamen.</td>
+                            </tr>
+                            <tr>
+                                <td>De 12.450 € a 20.200 €</td>
+                                <td>24,0 %</td>
+                                <td>Solo tributa al 24 % la fracción comprendida entre ambas cantidades (7.750 €).</td>
+                            </tr>
+                            <tr>
+                                <td>De 20.200 € a 35.200 €</td>
+                                <td>30,0 %</td>
+                                <td>Se aplica exclusivamente al tramo que excede los 20.200 €.</td>
+                            </tr>
+                            <tr>
+                                <td>De 35.200 € a 60.000 €</td>
+                                <td>37,0 %</td>
+                                <td>Tramo medio-alto progresivo.</td>
+                            </tr>
+                            <tr>
+                                <td>Más de 60.000 €</td>
+                                <td>45,0 % – 47,0 %</td>
+                                <td>Aplicable únicamente a la parte del salario que supera los 60.000 €.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h2>3. Ejemplo numérico resuelto: salario bruto de 28.000 € en 14 pagas</h2>
+                    <p>Para un trabajador con contrato indefinido, soltero y sin hijos, con un salario bruto anual de <strong>28.000,00 €</strong>:</p>
+                    <ol>
+                        <li><strong>Seguridad Social (6,50 %):</strong> 28.000 × 0,065 = <strong>1.820,00 €</strong> al año.</li>
+                        <li><strong>Base sujeta a escala:</strong> 28.000 − 1.820 − 2.000 (gastos generales) = <strong>24.180,00 €</strong>.</li>
+                        <li><strong>Cuota por tramos:</strong> 12.450 € al 19 % (2.365,50 €) + 7.750 € al 24 % (1.860,00 €) + 3.980 € al 30 % (1.194,00 €) = <strong>5.419,50 €</strong>.</li>
+                        <li><strong>Descuento por mínimo personal (5.550 € al 19 %):</strong> 5.419,50 − 1.054,50 = 4.365,00 € (que ajustado por la tarifa autonómica media sitúa la retención anual orientativa en torno a <strong>3.248 € – 4.365 €</strong> según comunidad autónoma).</li>
+                    </ol>
+
+                    <div class="callout-box callout-warn">
+                        <strong>Importante sobre el Modelo 145:</strong> Al incorporarte a una empresa o cuando cambie tu situación familiar (nacimiento de un hijo, matrimonio o reconocimiento de discapacidad), debes comunicarlo mediante el <em>Modelo 145 de la AEAT</em> para que el departamento de recursos humanos ajuste correctamente tu porcentaje de retención mensual.
+                    </div>
+                `
+            },
+            {
+                id: 'calcular-finiquito',
+                category: 'Trámites y Ayudas',
+                tags: ['Finiquito', 'Despido', 'Trabajo', 'Indemnización'],
+                title: 'Cómo calcular y revisar tu finiquito paso a paso antes de firmar',
+                summary: 'Aprende a distinguir entre finiquito e indemnización, qué conceptos salariales debe incluir tu liquidación, cómo calcular las pagas extras devengadas y un ejemplo numérico resuelto.',
+                date: 'Diciembre 2026',
+                readTime: '10 min lectura',
+                author: 'Elena Navarro · Administración Electrónica y Laboral',
+                sources: [
+                    { label: 'Real Decreto Legislativo 2/2015 — Estatuto de los Trabajadores (arts. 31, 49, 51, 53 y 56)', url: 'https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430' },
+                    { label: 'Ley 35/2006 del IRPF — Artículo 7.e) sobre exención de indemnizaciones por despido', url: 'https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764' },
+                    { label: 'Ministerio de Trabajo y Economía Social — Guía Laboral sobre extinción del contrato', url: 'https://www.mites.gob.es/' }
+                ],
+                faqs: [
+                    {
+                        q: '¿Tengo derecho a finiquito si me voy voluntariamente de la empresa?',
+                        a: 'Sí. El finiquito corresponde siempre a cualquier trabajador cuya relación laboral finaliza, sea cual sea la causa (incluso baja voluntaria o despido disciplinario), porque recoge salarios ya devengados por tu trabajo. Lo que no corresponde en baja voluntaria es indemnización ni prestación por desempleo.'
+                    },
+                    {
+                        q: '¿Qué plazo tengo para reclamar si el finiquito está mal calculado o no me lo pagan?',
+                        a: 'Para reclamar cantidades salariales impagadas del finiquito dispones de un plazo de 1 año desde el momento en que debieron abonarse. Sin embargo, si lo que deseas impugnar es la procedencia del despido o la cuantía de la indemnización, el plazo de caducidad es de solo 20 días hábiles.'
+                    },
+                    {
+                        q: '¿Debo firmar "No conforme" aunque el cálculo parezca correcto?',
+                        a: 'Escribir la fecha real de entrega y la expresión "Recibido, no conforme" junto a tu firma es una precaución habitual y legítima que no invalida el cobro ni perjudica a la empresa si todo está bien, pero protege tu derecho a revisar tranquilamente las cifras con un especialista durante los días siguientes.'
+                    }
+                ],
+                body: `
+                    <p>Cuando finaliza una relación laboral —ya sea por fin de contrato temporal, despido o dimisión voluntaria—, la empresa está obligada a entregarte una propuesta de liquidación de las cantidades adeudadas hasta ese día. Aunque coloquialmente todo se engloba bajo la palabra <strong>finiquito</strong>, jurídicamente conviene diferenciar dos bloques distintos.</p>
+
+                    <div class="callout-box callout-docs">
+                        <strong>Documentación que debes recibir el último día:</strong> 1) Carta de despido o comunicación de fin de contrato, 2) Documento de liquidación y saldo (finiquito), 3) Nómina del último mes trabajado y 4) Certificado de empresa (enviado telemáticamente al SEPE).
+                    </div>
+
+                    <h2>1. Los cuatro conceptos habituales del finiquito</h2>
+                    <p>El finiquito liquida todo aquello que ya has generado con tu trabajo pero todavía no has cobrado o disfrutado:</p>
+                    <ol>
+                        <li><strong>Salario de los días trabajados del mes en curso:</strong> Si tu contrato termina el día 15 del mes, la empresa debe abonarte esos 15 días de salario base y complementos salariales habituales.</li>
+                        <li><strong>Vacaciones generadas y no disfrutadas:</strong> Por ley corresponden al menos 30 días naturales de vacaciones por año trabajado (2,5 días por cada mes). Si has generado 15 días y solo disfrutaste 7, la empresa debe pagarte los 8 días restantes y cotizar por ellos a la Seguridad Social.</li>
+                        <li><strong>Parte proporcional de las pagas extraordinarias:</strong> Si cobras en 14 pagas (sin prorratear), tendrás derecho a cobrar la fracción devengada de cada paga extra pendiente según los meses y días transcurridos desde su último abono (devengo semestral de 6 meses o devengo anual de 12 meses según marque tu convenio colectivo).</li>
+                        <li><strong>Horas extraordinarias o variables pendientes:</strong> Cualquier hora extra realizada y no compensada o prima devengada pendiente de liquidación.</li>
+                    </ol>
+
+                    <h2>2. Diferencia entre finiquito e indemnización por despido</h2>
+                    <p>Mientras el finiquito siempre se cobra, la <strong>indemnización</strong> es una compensación económica adicional que depende exclusivamente de la causa legal por la que finaliza el contrato:</p>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Causa de extinción del contrato</th>
+                                <th>Días de indemnización por año</th>
+                                <th>Tope máximo legal</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Baja voluntaria o periodo de prueba</strong></td>
+                                <td>0 días</td>
+                                <td>No genera indemnización</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Fin de contrato temporal</strong> (circunstancias de la producción)</td>
+                                <td>12 días por año trabajado</td>
+                                <td>Proporcional a la duración del contrato</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Despido objetivo o colectivo (ERE)</strong></td>
+                                <td>20 días por año trabajado</td>
+                                <td>Máximo 12 mensualidades</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Despido improcedente</strong> (contratos posteriores a feb. 2012)</td>
+                                <td>33 días por año trabajado</td>
+                                <td>Máximo 24 mensualidades</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h2>3. Ejemplo numérico resuelto</h2>
+                    <p>Supongamos un trabajador con un salario bruto anual de <strong>24.000,00 €</strong> en 14 pagas (1.714,29 € por paga), con 2 años completos de antigüedad, que causa baja por <strong>despido objetivo</strong> el día 15 del mes tras haber devengado 3 meses de la paga extra semestral y teniendo 8 días de vacaciones sin disfrutar:</p>
+                    <ul>
+                        <li><strong>Salario diario regulador:</strong> 24.000 € / 365 días = <strong>65,75 €/día</strong>.</li>
+                        <li><strong>15 días trabajados del mes:</strong> 15 × 65,75 € = <strong>986,30 € brutos</strong>.</li>
+                        <li><strong>8 días de vacaciones pendientes:</strong> 8 × 65,75 € = <strong>526,03 € brutos</strong>.</li>
+                        <li><strong>Paga extra devengada (3 de 6 meses):</strong> 1.714,29 € × (3 / 6) = <strong>857,14 € brutos</strong>.</li>
+                        <li><strong>Indemnización despido objetivo (20 días × 2 años):</strong> 40 × 65,75 € = <strong>2.630,14 €</strong> (exentos de IRPF).</li>
+                        <li><strong>Total liquidación bruta:</strong> 986,30 + 526,03 + 857,14 + 2.630,14 = <strong>4.999,61 €</strong> (de los cuales los tres primeros conceptos llevan sus correspondientes retenciones de IRPF y cotización social).</li>
+                    </ul>
+
+                    <h2>4. Reglas de oro antes de estampar tu firma</h2>
+                    <ul>
+                        <li><strong>Comprueba siempre la fecha:</strong> Asegúrate de que la fecha que figura en el documento coincide con el día real en que te lo entregan, ya que los plazos legales de reclamación empiezan a contar desde ese día.</li>
+                        <li><strong>Verifica el pago efectivo:</strong> Si el documento incluye una cláusula tipo <em>"con el percibo de esta cantidad el trabajador se da por saldado y finiquitado"</em> pero aún no tienes el dinero en tu cuenta, añade explícitamente <strong>"Pendiente de cobro"</strong> junto a tu firma.</li>
+                    </ul>
+                `
+            },
+            {
+                id: 'certificado-digital',
+                category: 'Trámites y Ayudas',
+                tags: ['Certificado Digital', 'FNMT', 'Trámites Online', 'DNI'],
+                title: 'Cómo obtener el Certificado Digital de la FNMT paso a paso sin errores',
+                summary: 'El Certificado Digital permite presentar la Renta, descargar tu vida laboral y solicitar ayudas públicas desde el ordenador o móvil en segundos.',
+                date: 'Diciembre 2026',
+                readTime: '7 min lectura',
+                author: 'Elena Navarro · Administración Electrónica y Laboral',
+                sources: [
+                    { label: 'Sede Electrónica FNMT-RCM (CERES) — Certificado de Persona Física', url: 'https://www.sede.fnmt.gob.es/certificados/persona-fisica' },
+                    { label: 'Punto de Acceso General de la Administración del Estado', url: 'https://administracion.gob.es/' }
+                ],
+                faqs: [
+                    {
+                        q: '¿Por qué me da error al descargar el certificado después de acreditar mi identidad?',
+                        a: 'El motivo más frecuente es intentar descargar el certificado desde un navegador distinto, desde otro ordenador o tras haber borrado las cookies/historial del navegador entre la solicitud y la descarga. Todo el proceso debe realizarse en el mismo equipo y navegador.'
+                    },
+                    {
+                        q: '¿Cuánto tiempo dura el Certificado Digital y cómo se renueva?',
+                        a: 'El certificado de persona física de la FNMT tiene una validez de 4 años. Durante los 60 días previos a su fecha de caducidad puedes renovarlo de forma 100% online y gratuita desde la web de la FNMT sin necesidad de volver a acreditar tu identidad.'
+                    },
+                    {
+                        q: '¿Puedo instalar el mismo certificado digital en el móvil y en otro ordenador?',
+                        a: 'Sí. Una vez descargado en tu navegador principal, debes exportarlo generando una copia de seguridad con contraseña (archivo con extensión .p12 o .pfx). Ese archivo se puede importar en tantos ordenadores o teléfonos móviles como necesites.'
+                    }
+                ],
+                body: `
+                    <p>Contar con un <strong>Certificado Digital de Persona Física</strong> expedido por la Fábrica Nacional de Moneda y Timbre (FNMT) elimina la necesidad de pedir cita previa presencial para la gran mayoría de gestiones ante Hacienda, la Seguridad Social, el SEPE, la DGT o tu Ayuntamiento.</p>
+
+                    <div class="callout-box callout-docs">
+                        <strong>Requisitos previos indispensables:</strong> 1) DNI o NIE en vigor, 2) Una cuenta de correo electrónico personal accesible y 3) Realizar la solicitud y la descarga posterior desde el <strong>mismo ordenador, mismo usuario y mismo navegador</strong> (Chrome, Firefox o Edge).
+                    </div>
+
+                    <h2>1. Solicitud del código por Internet (Fase 1)</h2>
+                    <ol>
+                        <li>Accede a la sede electrónica de la FNMT (<em>sede.fnmt.gob.es</em>) y entra en el apartado <strong>Certificados → Persona Física → Obtener Certificado Software → Solicitud vía internet</strong>.</li>
+                        <li>Descarga e instala previamente el programa oficial gratuito <strong>Configurador FNMT-RCM</strong> en tu ordenador.</li>
+                        <li>Rellena tu número de DNI/NIE, primer apellido y correo electrónico. Al pulsar en "Enviar petición", el navegador generará una clave privada en tu equipo y recibirás en tu email un <strong>código de solicitud de 9 dígitos</strong>.</li>
+                    </ol>
+
+                    <h2>2. Acreditación de identidad: Presencial o Vídeo Identificación (Fase 2)</h2>
+                    <p>Por seguridad jurídica, la Administración debe verificar que eres realmente el titular del documento de identidad antes de autorizar la emisión del certificado. Puedes elegir entre dos modalidades:</p>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Modalidad de acreditación</th>
+                                <th>Coste</th>
+                                <th>Plazo de validación</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Presencial en Oficina de Registro</strong> (Agencia Tributaria, Seguridad Social, Ayuntamientos adheridos)</td>
+                                <td>Gratuito</td>
+                                <td>Inmediato tras acudir con cita previa, tu DNI original y el código de 9 dígitos.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Vídeo identificación desde el móvil</strong> (App oficial Certificado Digital FNMT)</td>
+                                <td>2,99 € + IVA (tasa de servicio FNMT)</td>
+                                <td>Validación por un operador en un plazo máximo de 2 días hábiles.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h2>3. Descarga y exportación de copia de seguridad (Fase 3)</h2>
+                    <p>En cuanto recibas el correo confirmando que tu identidad ha sido acreditada, vuelve a entrar en la web de la FNMT en el apartado <strong>Descargar Certificado</strong> (desde el mismo ordenador y navegador donde iniciaste el trámite), introduce tu DNI, primer apellido y el código de solicitud.</p>
+
+                    <div class="callout-box callout-warn">
+                        <strong>Paso crítico de seguridad:</strong> Nada más instalarlo, abre el gestor de certificados de tu navegador y <strong>exporta una copia de seguridad incluyendo la clave privada</strong> (archivo <code>.p12</code> o <code>.pfx</code>) protegida con una contraseña robusta. Guárdala en un lugar seguro para poder instalarla en tu móvil o recuperarla si formateas el ordenador.
+                    </div>
+                `
+            },
+            {
+                id: 'paro-sepe',
+                category: 'Trámites y Ayudas',
+                tags: ['SEPE', 'Paro', 'Desempleo', 'Prestaciones'],
+                title: 'Prestación por desempleo (SEPE): requisitos, duración y cómo se calcula la cuantía',
+                summary: 'Todo lo que debes saber si has perdido tu empleo: plazo improrrogable de 15 días hábiles, días de derecho según lo cotizado, porcentajes aplicables y ejemplo práctico.',
+                date: 'Diciembre 2026',
+                readTime: '9 min lectura',
+                author: 'Elena Navarro · Administración Electrónica y Laboral',
+                sources: [
+                    { label: 'Servicio Público de Empleo Estatal (SEPE) — Prestación contributiva por desempleo', url: 'https://www.sepe.es/HomeSepe/Personas/distributiva-prestaciones/quiero-cobrar-el-paro.html' },
+                    { label: 'Real Decreto Legislativo 8/2015 — Ley General de la Seguridad Social (Título III, arts. 266-270)', url: 'https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724' }
+                ],
+                faqs: [
+                    {
+                        q: '¿Qué ocurre si tengo vacaciones pendientes de disfrutar cuando me despiden?',
+                        a: 'Los días de vacaciones pagadas y no disfrutadas en el finiquito se consideran periodo asimilado al alta. El plazo de 15 días hábiles para solicitar el paro no empieza a contar hasta que finalicen esos días de vacaciones retribuidas.'
+                    },
+                    {
+                        q: '¿Se sigue cotizando para la jubilación mientras cobras el paro?',
+                        a: 'Sí. Durante el cobro de la prestación contributiva por desempleo, el SEPE ingresa la aportación empresarial a la Seguridad Social y descuenta de tu prestación la cuota correspondiente al trabajador, por lo que ese tiempo cuenta como cotizado para tu futura jubilación.'
+                    },
+                    {
+                        q: '¿Puedo solicitar el paro sin tener certificado digital?',
+                        a: 'Sí. Además de la Sede Electrónica con Certificado Digital, DNIe o Cl@ve, el SEPE dispone de un formulario de pre-solicitud online en su web oficial y atención presencial mediante cita previa.'
+                    }
+                ],
+                body: `
+                    <p>La <strong>prestación contributiva por desempleo</strong> (conocida habitualmente como "el paro") protege a los trabajadores por cuenta ajena que pierden su empleo de manera involuntaria o ven reducida su jornada laboral entre un 10 % y un 70 %, siempre que acrediten un periodo mínimo de cotización previo.</p>
+
+                    <div class="callout-box callout-warn">
+                        <strong>Plazo clave de 15 días hábiles:</strong> Dispones de 15 días hábiles (no cuentan sábados, domingos ni festivos) desde el día siguiente al cese efectivo en la empresa (o tras finalizar las vacaciones pagadas en el finiquito) para presentar la solicitud. Si la presentas fuera de plazo, perderás tantos días de prestación como días hayan transcurrido de retraso.
+                    </div>
+
+                    <h2>1. Requisitos para acceder a la prestación contributiva</h2>
+                    <ul>
+                        <li><strong>Situación legal de desempleo:</strong> Despido (procedente o improcedente), finalización de contrato temporal, extinción durante el periodo de prueba a instancia del empresario o inclusión en un ERTE. La baja voluntaria no da derecho a prestación.</li>
+                        <li><strong>Inscripción como demandante de empleo:</strong> Debes darte de alta como demandante de empleo en el servicio autonómico de empleo de tu comunidad antes de tramitar la solicitud ante el SEPE.</li>
+                        <li><strong>Cotización mínima acumulada:</strong> Haber cotizado por desempleo al menos <strong>360 días</strong> dentro de los 6 años anteriores a la situación legal de desempleo (sin haber utilizado esas cotizaciones para una prestación anterior).</li>
+                    </ul>
+
+                    <h2>2. Tabla de duración según el tiempo cotizado</h2>
+                    <p>La duración de la prestación es proporcional a los días cotizados en los últimos seis años, con un mínimo de 4 meses y un máximo legal de 24 meses (art. 269 LGSS):</p>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Días cotizados (últimos 6 años)</th>
+                                <th>Duración de la prestación</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>De 360 a 539 días</td>
+                                <td>120 días (4 meses)</td>
+                            </tr>
+                            <tr>
+                                <td>De 540 a 719 días</td>
+                                <td>180 días (6 meses)</td>
+                            </tr>
+                            <tr>
+                                <td>De 720 a 899 días</td>
+                                <td>240 días (8 meses)</td>
+                            </tr>
+                            <tr>
+                                <td>De 1.080 a 1.259 días</td>
+                                <td>360 días (12 meses)</td>
+                            </tr>
+                            <tr>
+                                <td>De 1.800 a 1.979 días</td>
+                                <td>600 días (20 meses)</td>
+                            </tr>
+                            <tr>
+                                <td>2.160 días o más (6 años completos)</td>
+                                <td>720 días (24 meses — tope máximo)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h2>3. Cómo se calcula el importe mensual y ejemplo práctico</h2>
+                    <p>El SEPE calcula tu <strong>base reguladora diaria</strong> dividiendo entre 180 la suma de tus bases de cotización por contingencias profesionales de los últimos 180 días cotizados (excluyendo las horas extraordinarias):</p>
+                    <ul>
+                        <li><strong>Del día 1 al día 180 de prestación:</strong> Cobrarás el <strong>70 %</strong> de la base reguladora.</li>
+                        <li><strong>A partir del día 181 hasta el final:</strong> El porcentaje se sitúa en el <strong>60 %</strong> de la base reguladora.</li>
+                    </ul>
+                    <p><strong>Ejemplo:</strong> Si tu base de cotización mensual media de los últimos 6 meses (incluyendo la prorrata de pagas extras) fue de <strong>1.800,00 €</strong>, durante los primeros 180 días percibirás <strong>1.260,00 € brutos/mes</strong> (70 %) y a partir del séptimo mes <strong>1.080,00 € brutos/mes</strong> (60 %), aplicando sobre estas cifras la cotización del trabajador a la Seguridad Social (4,70 % sobre la base reguladora) y la retención de IRPF correspondiente. La cuantía resultante está sujeta a unos topes mínimos y máximos legales calculados en función del IPREM vigente y del número de hijos menores de 26 años a tu cargo.</p>
+                `
+            },
+            {
+                id: 'fondo-emergencia',
+                category: 'Finanzas Personales',
+                tags: ['Ahorro', 'Fondo de Emergencia', 'Seguridad Financiera'],
+                title: 'Cómo construir un fondo de emergencia sólido antes de empezar a invertir',
+                summary: 'El colchón financiero es la base de cualquier estrategia patrimonial: cuánto dinero reservar según tu perfil laboral, dónde guardarlo con liquidez inmediata y qué gastos cubre.',
+                date: 'Diciembre 2026',
+                readTime: '7 min lectura',
+                author: 'Carlos Mendoza · Redacción Financiera',
+                sources: [
+                    { label: 'Banco de España — Portal Cliente Bancario y educación financiera', url: 'https://clientebancario.bde.es/' },
+                    { label: 'CNMV y Banco de España — Plan de Educación Financiera (Finanzas para todos)', url: 'https://www.finanzasparatodos.es/' }
+                ],
+                faqs: [
+                    {
+                        q: '¿Debo invertir mi fondo de emergencia en bolsa o fondos de renta variable?',
+                        a: 'No. El objetivo del fondo de emergencia no es maximizar rentabilidad, sino estar disponible al 100% en cualquier momento sin pérdidas. Si surge una emergencia durante una caída bursátil del 25%, te verías obligado a vender con pérdidas.'
+                    },
+                    {
+                        q: '¿Qué se considera una verdadera emergencia y qué no?',
+                        a: 'Son emergencias reales una avería grave del coche necesario para trabajar, una reparación urgente en la vivienda, gastos médicos imprevistos o complementar ingresos tras un despido. No son emergencias las vacaciones, rebajas ni regalos navideños, que deben planificarse en el presupuesto ordinario.'
+                    },
+                    {
+                        q: '¿Cómo empiezo si actualmente no consigo ahorrar a final de mes?',
+                        a: 'Fija un primer micro-objetivo alcanzable de 1.000 euros automatizando una transferencia pequeña (por ejemplo, 50 € o 100 €) el mismo día en que cobras tu nómina hacia una cuenta separada sin tarjeta vinculada.'
+                    }
+                ],
+                body: `
+                    <p>Antes de plantearse invertir en fondos indexados, acciones o inmuebles, toda planificación financiera prudente comienza por construir un <strong>fondo de emergencia</strong>. Este colchón de liquidez actúa como un escudo que impide que un imprevisto económico te obligue a recurrir a préstamos rápidos con intereses elevados o a malvender tus inversiones en el peor momento del mercado.</p>
+
+                    <div class="callout-box callout-info">
+                        <strong>Regla de cálculo:</strong> Tu fondo de emergencia no se calcula en función de lo que ganas, sino en función de tus <strong>gastos fijos esenciales mensuales</strong> (alquiler o hipoteca, suministros básicos, alimentación, transporte y seguros obligatorios).
+                    </div>
+
+                    <h2>1. ¿Cuántos meses de gastos debes acumular?</h2>
+                    <p>El tamaño adecuado del colchón financiero depende directamente de la estabilidad de tus ingresos y de tus responsabilidades familiares:</p>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Perfil Laboral y Familiar</th>
+                                <th>Colchón Recomendado</th>
+                                <th>Justificación financiera</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Empleado indefinido sin cargas familiares</td>
+                                <td>3 a 4 meses de gastos esenciales</td>
+                                <td>Mayor estabilidad contractual y acceso a prestación por desempleo.</td>
+                            </tr>
+                            <tr>
+                                <td>Pareja con hipoteca o hijos a cargo</td>
+                                <td>6 meses de gastos esenciales</td>
+                                <td>Mayor rigidez de los gastos fijos mensuales inaplazables.</td>
+                            </tr>
+                            <tr>
+                                <td>Trabajador autónomo o ingresos variables</td>
+                                <td>6 a 9 meses de gastos esenciales</td>
+                                <td>Compensa meses de menor facturación o retrasos en cobros.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h2>2. Las tres condiciones donde guardar tu fondo de emergencia</h2>
+                    <p>El vehículo financiero elegido para depositar este ahorro debe cumplir simultáneamente tres requisitos:</p>
+                    <ul>
+                        <li><strong>Liquidez inmediata (24-48 horas):</strong> Debes poder disponer del dinero mediante transferencia ordinaria sin penalizaciones por cancelación anticipada.</li>
+                        <li><strong>Seguridad del principal:</strong> Sin volatilidad ni riesgo de mercado, respaldado por entidades supervisadas y cubiertas por el Fondo de Garantía de Depósitos (hasta 100.000 € por titular y entidad en la Unión Europea).</li>
+                        <li><strong>Separación operativa:</strong> Conviene mantenerlo en una cuenta distinta a tu cuenta corriente habitual (y sin tarjeta de débito asociada) para evitar gastarlo por impulso en el día a día.</li>
+                    </ul>
+
+                    <h2>3. Alternativas habituales en España</h2>
+                    <p>Las opciones más utilizadas para alojar el colchón de seguridad son las <strong>cuentas remuneradas sin comisiones ni vinculaciones</strong> (que ofrecen intereses diarios o mensuales manteniendo total disponibilidad) y, para perfiles con conocimientos básicos de inversión, los <strong>fondos monetarios a muy corto plazo</strong>, que invierten en letras del Tesoro y activos monetarios de alta calidad crediticia con ventaja fiscal en los traspasos.</p>
+                `
+            },
+            {
+                id: 'vida-laboral-pasos',
+                category: 'Trámites y Ayudas',
+                tags: ['Vida Laboral', 'Seguridad Social', 'Import@ss', 'SMS'],
+                title: 'Cómo descargar el Informe de Vida Laboral al instante por SMS o Certificado',
+                summary: 'Consulta todos tus periodos cotizados, tipos de jornada y fechas exactas de alta y baja en la Seguridad Social en menos de dos minutos desde el móvil.',
+                date: 'Noviembre 2026',
+                readTime: '6 min lectura',
+                author: 'Elena Navarro · Administración Electrónica y Laboral',
+                sources: [
+                    { label: 'Portal Import@ss — Tesorería General de la Seguridad Social (TGSS)', url: 'https://portal.seg-social.gob.es/' },
+                    { label: 'Sede Electrónica de la Seguridad Social — Trámites ciudadanos', url: 'https://sede.seg-social.gob.es/' }
+                ],
+                faqs: [
+                    {
+                        q: '¿Qué hago si mi número de teléfono móvil no coincide con el que tiene la Seguridad Social?',
+                        a: 'Si cambiaste de número y no puedes recibir el SMS, puedes actualizar tus datos de contacto online a través del servicio "Te ayudamos" del portal Import@ss adjuntando una fotografía de tu DNI/NIE por ambas caras y un autorretrato sosteniendo el documento.'
+                    },
+                    {
+                        q: '¿Por qué aparecen menos días cotizados de los que trabajé en un contrato a tiempo parcial?',
+                        a: 'Actualmente, tras las reformas legales vigentes, los periodos trabajados a tiempo parcial computan como días completos a efectos de acreditar los periodos mínimos de carencia para pensiones, aunque en la columna de coeficientes se refleja el porcentaje de jornada realizada (CTP).'
+                    },
+                    {
+                        q: '¿El informe descargado en PDF tiene validez oficial ante bancos o empresas?',
+                        a: 'Sí. El documento PDF descargado desde Import@ss incluye en su pie de página un Código Electrónico de Autenticidad (CEA) que permite a cualquier entidad verificar su autenticidad e integridad online.'
+                    }
+                ],
+                body: `
+                    <p>El <strong>Informe de Vida Laboral</strong> es un documento oficial emitido por la Tesorería General de la Seguridad Social (TGSS) que recopila cronológicamente todas las situaciones de alta y baja de un trabajador en los distintos regímenes de la Seguridad Social (Régimen General, Autónomos, Empleados de Hogar, etc.).</p>
+
+                    <div class="callout-box callout-info">
+                        <strong>Método más rápido sin certificado digital:</strong> Si tu número de teléfono móvil ya está registrado en la base de datos de la Seguridad Social, puedes descargar el PDF oficial en menos de dos minutos mediante un código SMS gratuito.
+                    </div>
+
+                    <h2>1. Pasos para descargar la Vida Laboral por SMS (Portal Import@ss)</h2>
+                    <ol>
+                        <li>Accede directamente al portal oficial de la Tesorería General de la Seguridad Social: <strong>portal.seg-social.gob.es</strong> (Import@ss).</li>
+                        <li>Pulsa en la sección <strong>"Vida laboral e informes"</strong> y selecciona <strong>"Informe de tu vida laboral"</strong>.</li>
+                        <li>Haz clic en el botón <strong>"Consultar vida laboral"</strong> y elige como método de identificación <strong>"Vía SMS"</strong>.</li>
+                        <li>Introduce tu número de DNI o NIE, tu fecha de nacimiento y tu número de teléfono móvil.</li>
+                        <li>Recibirás al instante un mensaje SMS con un código numérico de un solo uso. Introdúcelo en pantalla y podrás consultar tus datos y descargar el informe completo en formato PDF.</li>
+                    </ol>
+
+                    <h2>2. Tres datos clave que debes revisar en tu informe</h2>
+                    <p>Descargar la vida laboral una o dos veces al año es un hábito preventivo muy recomendable para detectar errores administrativos antes de que prescriban:</p>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Columna del Informe</th>
+                                <th>Qué debes comprobar</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Fecha de alta y fecha de efecto</strong></td>
+                                <td>Verifica que la empresa te dio de alta el primer día real que empezaste a trabajar y no días más tarde.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>C.T.P. (Coeficiente de Tiempo Parcial)</strong></td>
+                                <td>Si trabajas a jornada completa, la casilla debe figurar vacía o al 100%. Si aparece un porcentaje inferior por error, reclámalo.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>G.C. (Grupo de Cotización)</strong></td>
+                                <td>Indica tu categoría profesional (del grupo 1 para ingenieros y licenciados al grupo 10 para peones).</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                `
+            },
+            {
+                id: 'regla-50-30-20',
+                category: 'Finanzas Personales',
+                tags: ['Presupuesto', 'Ahorro', '50/30/20', 'Finanzas'],
+                title: 'El método 50/30/20 para organizar tu presupuesto mensual y automatizar el ahorro',
+                summary: 'Un sistema sencillo de distribución de ingresos netos que te permite cubrir necesidades esenciales, disfrutar de tu ocio sin culpa y ahorrar todos los meses.',
+                date: 'Diciembre 2026',
+                readTime: '7 min lectura',
+                author: 'Carlos Mendoza · Redacción Financiera',
+                sources: [
+                    { label: 'Banco de España — Guía práctica de planificación presupuestaria familiar', url: 'https://www.finanzasparatodos.es/es/secciones/actualidad/presupuesto.html' }
+                ],
+                faqs: [
+                    {
+                        q: '¿Los porcentajes 50/30/20 se calculan sobre el sueldo bruto o sobre el neto?',
+                        a: 'Siempre sobre tus ingresos netos mensuales reales (el dinero que efectivamente recibes en tu cuenta bancaria tras descontar IRPF y Seguridad Social).'
+                    },
+                    {
+                        q: '¿Qué hago si el alquiler o la hipoteca hace que mis gastos básicos superen el 50%?',
+                        a: 'En ciudades con alto coste de vivienda es habitual adaptar la regla a una distribución 60/20/20 o 60/25/15, reduciendo temporalmente la partida de ocio y estilo de vida para mantener intacto el hábito del ahorro mensual.'
+                    },
+                    {
+                        q: '¿Dónde entra el pago de deudas o préstamos personales dentro de este método?',
+                        a: 'Las cuotas mínimas obligatorias de préstamos forman parte del bloque de necesidades (50%). Si realizas amortizaciones anticipadas extraordinarias para eliminar una deuda cara más rápido, ese esfuerzo extra se contabiliza dentro del 20% de ahorro y mejora patrimonial.'
+                    }
+                ],
+                body: `
+                    <p>Anotar manualmente cada gasto diario en una hoja de cálculo suele funcionar las dos primeras semanas, pero acaba abandonándose por agotamiento. El <strong>método 50/30/20</strong> resuelve este problema sustituyendo el microcontrol por una estructura clara de tres grandes bloques porcentuales sobre tus ingresos netos mensuales.</p>
+
+                    <h2>1. Distribución de tus ingresos netos mensuales</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Bloque Presupuestario</th>
+                                <th>Porcentaje</th>
+                                <th>Partidas incluidas</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Necesidades Básicas</strong></td>
+                                <td>50 %</td>
+                                <td>Alquiler o hipoteca, comunidad, electricidad, agua, gas, alimentación básica en el hogar, transporte al trabajo y seguros esenciales.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Estilo de Vida y Ocio</strong></td>
+                                <td>30 %</td>
+                                <td>Restaurantes, viajes, gimnasio, suscripciones de entretenimiento, compras no esenciales y aficiones.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Ahorro e Inversión</strong></td>
+                                <td>20 %</td>
+                                <td>Construcción del fondo de emergencia, ahorro para objetivos a medio plazo e inversión periódica (puedes simular su efecto con nuestra calculadora de interés compuesto).</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h2>2. El hábito clave: "págate a ti mismo primero"</h2>
+                    <p>La mayoría de las personas intenta ahorrar lo que sobra al llegar el día 28 del mes, momento en el que habitualmente queda muy poco margen. Para que el sistema 50/30/20 funcione de forma automática:</p>
+                    <ol>
+                        <li>Configura una <strong>transferencia periódica automática</strong> el día 1 o 2 de cada mes (justo después de recibir tu nómina) enviando ese 20 % a una cuenta de ahorro separada.</li>
+                        <li>Domicilia todos los recibos fijos esenciales en tu cuenta principal y mantén controlado el límite del 50 %.</li>
+                        <li>Utiliza el 30 % restante para tu ocio y compras personales con total tranquilidad, sabiendo que tus obligaciones y tu ahorro mensual ya están cubiertos.</li>
+                    </ol>
+
+                    <div class="callout-box callout-info">
+                        <strong>Comprueba el impacto a largo plazo:</strong> Ahorrar 250 € al mes (el 20% de un sueldo neto de 1.250 €) de forma constante y ponerlo a trabajar puede generar un patrimonio significativo con el paso de los años. Pruébalo en nuestro <a href="/#calculadoras-section" onclick="scrollToCalculators(event); switchCalcTab('compuesto')" class="text-emerald-800 font-semibold underline">Simulador de Interés Compuesto e Inflación</a>.
+                    </div>
+                `
+            }
+        ];
+
+        let currentCategory = 'todos';
+        let currentSearch = '';
+
+        function getSiteOrigin() {
+            return window.location.origin && window.location.origin !== 'null'
+                ? window.location.origin
+                : 'https://tramiteclaro.es';
+        }
+
+        // =========================================================
+        // INICIALIZACIÓN Y ENRUTAMIENTO LIMPIO (HISTORY API)
+        // =========================================================
+        document.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+            renderArticles();
+            calculateNetSalary();
+            calculateCompound();
+            toggleExtraPayMonths();
+            calculateFiniquito();
+            handlePathRoute(window.location.pathname, window.location.hash, false);
+        });
+
+        window.addEventListener('popstate', () => {
+            handlePathRoute(window.location.pathname, window.location.hash, false);
+        });
+
+        function navigateTo(path, event) {
+            if (event) event.preventDefault();
+            const normalized = path.startsWith('/') ? path : '/' + path;
+            if (window.location.pathname !== normalized) {
+                window.history.pushState({}, '', normalized);
+            }
+            handlePathRoute(normalized, '', true);
+        }
+
+        function handlePathRoute(pathname, hash, shouldScrollTop) {
+            const cleanPath = (pathname || '/').replace(/\/+$/, '') || '/';
+            const origin = getSiteOrigin();
+
+            if (cleanPath === '/' || cleanPath === '/index.html') {
+                showViewOnly('inicio', shouldScrollTop);
+                updateSEOMetadata(
+                    'TrámiteClaro | Guías Prácticas de Finanzas Personales y Trámites en España',
+                    'Guías paso a paso sobre trámites administrativos, ayudas públicas, calculadoras financieras (sueldo neto, interés compuesto, finiquito) y ahorro personal con fuentes oficiales.',
+                    `${origin}/`,
+                    {
+                        '@context': 'https://schema.org',
+                        '@type': 'WebSite',
+                        'name': 'TrámiteClaro',
+                        'url': `${origin}/`,
+                        'inLanguage': 'es-ES'
+                    }
+                );
+                if (hash === '#calculadoras-section' || hash === '#calculadoras') {
+                    setTimeout(() => {
+                        const el = document.getElementById('calculadoras-section');
+                        if (el) el.scrollIntoView({ behavior: 'smooth' });
+                    }, 60);
+                }
+                return;
+            }
+
+            if (cleanPath.startsWith('/guias/')) {
+                const slug = cleanPath.replace('/guias/', '').replace(/\/$/, '');
+                renderArticleDetail(slug);
+                return;
+            }
+
+            if (cleanPath === '/categoria/tramites') {
+                applyCategoryFilter('Trámites y Ayudas', true);
+                updateSEOMetadata(
+                    'Trámites y Ayudas Públicas en España | TrámiteClaro',
+                    'Guías prácticas sobre Certificado Digital, Vida Laboral, finiquito y prestación por desempleo del SEPE.',
+                    `${origin}/categoria/tramites/`,
+                    null
+                );
+                return;
+            }
+
+            if (cleanPath === '/categoria/finanzas') {
+                applyCategoryFilter('Finanzas Personales', true);
+                updateSEOMetadata(
+                    'Finanzas Personales y Ahorro | TrámiteClaro',
+                    'Guías sobre nómina e IRPF, fondo de emergencia y presupuesto mensual 50/30/20.',
+                    `${origin}/categoria/finanzas/`,
+                    null
+                );
+                return;
+            }
+
+            const staticViews = {
+                '/sobre-nosotros': {
+                    view: 'sobre-nosotros',
+                    title: 'Sobre Nosotros y Metodología Editorial | TrámiteClaro',
+                    desc: 'Conoce al equipo editorial de TrámiteClaro y nuestros estándares de verificación con fuentes oficiales.'
+                },
+                '/contacto': {
+                    view: 'contacto',
+                    title: 'Contacto y Sugerencias | TrámiteClaro',
+                    desc: 'Contacta con la redacción editorial de TrámiteClaro para sugerir nuevas guías o avisar de cambios normativos.'
+                },
+                '/privacidad': {
+                    view: 'privacidad',
+                    title: 'Política de Privacidad | TrámiteClaro',
+                    desc: 'Información sobre protección de datos personales (RGPD) y servicios utilizados en TrámiteClaro.'
+                },
+                '/aviso-legal': {
+                    view: 'aviso-legal',
+                    title: 'Aviso Legal y Condiciones de Uso | TrámiteClaro',
+                    desc: 'Aviso legal en cumplimiento de la LSSI-CE y exención de responsabilidad profesional.'
+                },
+                '/cookies': {
+                    view: 'cookies',
+                    title: 'Política de Cookies | TrámiteClaro',
+                    desc: 'Información sobre el uso de almacenamiento técnico en TrámiteClaro.'
+                }
+            };
+
+            if (staticViews[cleanPath]) {
+                const page = staticViews[cleanPath];
+                showViewOnly(page.view, true);
+                updateSEOMetadata(
+                    page.title,
+                    page.desc,
+                    `${origin}${cleanPath}/`,
+                    {
+                        '@context': 'https://schema.org',
+                        '@type': 'WebPage',
+                        'name': page.title,
+                        'description': page.desc,
+                        'url': `${origin}${cleanPath}/`
+                    }
+                );
+                return;
+            }
+
+            // Fallback a inicio si la ruta no existe
+            showViewOnly('inicio', shouldScrollTop);
+        }
+
+        function showViewOnly(viewName, scrollTop = true) {
+            document.querySelectorAll('.view-section').forEach(sec => sec.classList.add('hidden'));
+            const target = document.getElementById('view-' + viewName);
+            if (target) {
+                target.classList.remove('hidden');
+            }
+            if (scrollTop) {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+            lucide.createIcons();
+        }
+
+        function scrollToCalculators(event) {
+            if (event) event.preventDefault();
+            if (window.location.pathname !== '/') {
+                window.history.pushState({}, '', '/#calculadoras-section');
+                showViewOnly('inicio', false);
+            }
+            setTimeout(() => {
+                const el = document.getElementById('calculadoras-section');
+                if (el) el.scrollIntoView({ behavior: 'smooth' });
+            }, 60);
+        }
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            const btn = document.getElementById('mobileMenuBtn');
+            const isHidden = menu.classList.toggle('hidden');
+            if (btn) btn.setAttribute('aria-expanded', String(!isHidden));
+        }
+
+        function updateSEOMetadata(title, description, canonicalUrl, schemaObj) {
+            document.title = title;
+            const metaDesc = document.getElementById('metaDescription');
+            if (metaDesc) metaDesc.setAttribute('content', description);
+            const metaCan = document.getElementById('metaCanonical');
+            if (metaCan) metaCan.setAttribute('href', canonicalUrl);
+            const ogTitle = document.getElementById('ogTitle');
+            if (ogTitle) ogTitle.setAttribute('content', title);
+            const ogDesc = document.getElementById('ogDescription');
+            if (ogDesc) ogDesc.setAttribute('content', description);
+
+            const sdScript = document.getElementById('structuredData');
+            if (sdScript && schemaObj) {
+                sdScript.textContent = JSON.stringify(schemaObj);
+            }
+        }
+
+        // =========================================================
+        // RENDERIZADO Y FILTRADO DE ARTÍCULOS
+        // =========================================================
+        function filterCategory(category, event) {
+            if (event) event.preventDefault();
+            if (category === 'Trámites y Ayudas') {
+                navigateTo('/categoria/tramites/');
+            } else if (category === 'Finanzas Personales') {
+                navigateTo('/categoria/finanzas/');
+            } else {
+                applyCategoryFilter('todos', false);
+                if (window.location.pathname !== '/') {
+                    window.history.pushState({}, '', '/');
+                }
+            }
+        }
+
+        function applyCategoryFilter(category, scrollToSection) {
+            currentCategory = category;
+            showViewOnly('inicio', false);
+
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                btn.classList.remove('bg-slate-100', 'text-navy-900', 'font-semibold');
+                btn.classList.add('text-slate-700', 'font-medium');
+            });
+            if (category === 'todos') {
+                document.getElementById('nav-todos').classList.add('bg-slate-100', 'text-navy-900', 'font-semibold');
+            } else if (category === 'Trámites y Ayudas') {
+                document.getElementById('nav-tramites').classList.add('bg-slate-100', 'text-navy-900', 'font-semibold');
+            } else if (category === 'Finanzas Personales') {
+                document.getElementById('nav-finanzas').classList.add('bg-slate-100', 'text-navy-900', 'font-semibold');
+            }
+
+            document.querySelectorAll('.cat-pill').forEach(pill => {
+                if (pill.dataset.cat === category) {
+                    pill.className = 'cat-pill px-3.5 py-1.5 rounded-full text-xs font-semibold bg-navy-900 text-white transition';
+                } else {
+                    pill.className = 'cat-pill px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white border border-slate-300 text-slate-700 hover:border-navy-900 transition';
+                }
+            });
+
+            renderArticles();
+
+            if (scrollToSection && category !== 'todos') {
+                setTimeout(() => {
+                    const el = document.getElementById('guias-section');
+                    if (el) el.scrollIntoView({ behavior: 'smooth' });
+                }, 80);
+            }
+        }
+
+        function handleSearch(query) {
+            currentSearch = query.trim().toLowerCase();
+            document.getElementById('searchInput').value = query;
+            document.getElementById('mobileSearchInput').value = query;
+
+            if (document.getElementById('view-inicio').classList.contains('hidden')) {
+                showViewOnly('inicio', false);
+            }
+            renderArticles();
+        }
+
+        function renderArticles() {
+            const grid = document.getElementById('articlesGrid');
+            const filtered = ARTICLES.filter(art => {
+                const matchesCat = currentCategory === 'todos' || art.category === currentCategory;
+                const matchesSearch = !currentSearch ||
+                    art.title.toLowerCase().includes(currentSearch) ||
+                    art.summary.toLowerCase().includes(currentSearch) ||
+                    art.category.toLowerCase().includes(currentSearch) ||
+                    art.tags.some(t => t.toLowerCase().includes(currentSearch));
+                return matchesCat && matchesSearch;
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `
+                    <div class="sm:col-span-2 bg-white border border-slate-200 rounded-2xl p-8 text-center space-y-3">
+                        <p class="font-display font-bold text-navy-900">No hemos encontrado guías con "${currentSearch}"</p>
+                        <p class="text-sm text-slate-600">Prueba con otros términos como "IRPF", "Finiquito", "Certificado", "SEPE" o "Ahorro".</p>
+                        <button type="button" onclick="handleSearch(''); filterCategory('todos')" class="px-4 py-2 rounded-xl bg-navy-900 text-white text-xs font-semibold">
+                            Mostrar todas las guías
+                        </button>
+                    </div>
+                `;
+                return;
+            }
+
+            grid.innerHTML = filtered.map(art => {
+                const badgeColor = art.category === 'Trámites y Ayudas'
+                    ? 'bg-sky-50 text-sky-800 border-sky-200'
+                    : 'bg-emerald-50 text-emerald-800 border-emerald-200';
+
+                return `
+                    <article class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm hover:shadow-md hover:border-slate-300 transition flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="px-2.5 py-1 rounded-full text-[11px] font-bold border ${badgeColor}">
+                                    ${art.category}
+                                </span>
+                                <span class="text-[11px] text-slate-500 font-medium">${art.readTime}</span>
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-navy-900 leading-snug mb-2.5">
+                                <a href="/guias/${art.id}/" onclick="openArticle('${art.id}', event)" class="text-left hover:text-emerald-700 transition">
+                                    ${art.title}
+                                </a>
+                            </h3>
+                            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                                ${art.summary}
+                            </p>
+                        </div>
+                        <div>
+                            <div class="flex flex-wrap gap-1.5 mb-3">
+                                ${art.tags.map(tag => `<span class="text-[10px] px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 font-medium">#${tag}</span>`).join('')}
+                            </div>
+                            <div class="pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs">
+                                <span class="text-slate-500">Rev. ${art.date}</span>
+                                <a href="/guias/${art.id}/" onclick="openArticle('${art.id}', event)" class="font-semibold text-emerald-700 hover:text-emerald-800 inline-flex items-center gap-1 group">
+                                    Leer guía completa
+                                    <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+
+            lucide.createIcons();
+        }
+
+        function openArticle(articleId, event) {
+            if (event) event.preventDefault();
+            navigateTo(`/guias/${articleId}/`);
+        }
+
+        function renderArticleDetail(articleId) {
+            const art = ARTICLES.find(a => a.id === articleId);
+            if (!art) {
+                navigateTo('/');
+                return;
+            }
+
+            const origin = getSiteOrigin();
+            document.getElementById('artBreadcrumbCat').innerText = art.category;
+            document.getElementById('artBreadcrumbTitle').innerText = art.title;
+            document.getElementById('artCategoryBadge').innerText = art.category;
+            document.getElementById('artDate').innerText = art.date;
+            document.getElementById('artReadTime').innerText = art.readTime;
+            document.getElementById('artTitle').innerText = art.title;
+            document.getElementById('artSummary').innerText = art.summary;
+            document.getElementById('artAuthor').innerText = art.author;
+
+            const bodyContainer = document.getElementById('artBody');
+            bodyContainer.innerHTML = art.body;
+
+            const headings = bodyContainer.querySelectorAll('h2');
+            const tocList = document.getElementById('artTocList');
+            tocList.innerHTML = Array.from(headings).map((h2, idx) => {
+                const anchorId = `sec-${art.id}-${idx}`;
+                h2.id = anchorId;
+                return `
+                    <li>
+                        <button type="button" onclick="document.getElementById('${anchorId}').scrollIntoView({behavior:'smooth'})" class="text-left hover:underline flex items-center gap-2">
+                            <span class="text-xs text-slate-400">0${idx + 1}.</span>
+                            <span>${h2.innerText}</span>
+                        </button>
+                    </li>
+                `;
+            }).join('');
+
+            const faqContainer = document.getElementById('artFaqContainer');
+            faqContainer.innerHTML = art.faqs.map((faq, idx) => `
+                <details class="group bg-slate-50 border border-slate-200 rounded-xl overflow-hidden" ${idx === 0 ? 'open' : ''}>
+                    <summary class="flex items-center justify-between gap-4 p-4 cursor-pointer font-display font-bold text-sm text-navy-900 list-none select-none hover:bg-slate-100/70 transition">
+                        <span>${faq.q}</span>
+                        <i data-lucide="chevron-down" class="w-4 h-4 text-emerald-600 shrink-0 transition-transform group-open:rotate-180"></i>
+                    </summary>
+                    <div class="px-4 pb-4 pt-1 text-sm text-slate-700 leading-relaxed border-t border-slate-200/70 bg-white">
+                        ${faq.a}
+                    </div>
+                </details>
+            `).join('');
+
+            document.getElementById('artSources').innerHTML = art.sources
+                .map(src => `
+                    <li>
+                        <a href="${src.url}" target="_blank" rel="noopener noreferrer" class="text-emerald-800 hover:underline font-medium inline-flex items-center gap-1">
+                            <span>${src.label}</span>
+                            <i data-lucide="external-link" class="w-3 h-3"></i>
+                        </a>
+                    </li>
+                `)
+                .join('');
+
+            const related = ARTICLES.filter(a => a.id !== articleId).slice(0, 4);
+            document.getElementById('relatedArticlesList').innerHTML = related.map(rel => `
+                <a href="/guias/${rel.id}/" onclick="openArticle('${rel.id}', event)" class="w-full text-left p-3 rounded-xl bg-slate-50 hover:bg-slate-100 transition block">
+                    <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-700 block mb-1">${rel.category}</span>
+                    <span class="text-xs font-bold text-navy-900 leading-snug block">${rel.title}</span>
+                </a>
+            `).join('');
+
+            const articleSchema = {
+                '@context': 'https://schema.org',
+                '@graph': [
+                    {
+                        '@type': 'Article',
+                        'headline': art.title,
+                        'description': art.summary,
+                        'author': { '@type': 'Person', 'name': art.author },
+                        'publisher': { '@type': 'Organization', 'name': 'TrámiteClaro' },
+                        'mainEntityOfPage': `${origin}/guias/${art.id}/`,
+                        'inLanguage': 'es-ES'
+                    },
+                    {
+                        '@type': 'FAQPage',
+                        'mainEntity': art.faqs.map(f => ({
+                            '@type': 'Question',
+                            'name': f.q,
+                            'acceptedAnswer': { '@type': 'Answer', 'text': f.a }
+                        }))
+                    }
+                ]
+            };
+
+            updateSEOMetadata(
+                `${art.title} | TrámiteClaro`,
+                art.summary,
+                `${origin}/guias/${art.id}/`,
+                articleSchema
+            );
+
+            showViewOnly('articulo', true);
+        }
+
+        // =========================================================
+        // CALCULADORAS FINANCIERAS INTERACTIVAS
+        // =========================================================
+        function switchCalcTab(tab) {
+            const tabs = ['neto', 'compuesto', 'finiquito'];
+            tabs.forEach(t => {
+                const panel = document.getElementById(`calc-panel-${t}`);
+                const btn = document.getElementById(`tab-calc-${t}`);
+                if (t === tab) {
+                    panel.classList.remove('hidden');
+                    btn.setAttribute('aria-selected', 'true');
+                    btn.className = 'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-white text-navy-900 shadow-sm transition';
+                } else {
+                    panel.classList.add('hidden');
+                    btn.setAttribute('aria-selected', 'false');
+                    btn.className = 'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium text-slate-700 hover:text-navy-900 transition';
+                }
+            });
+        }
+
+        function formatEUR(num) {
+            return new Intl.NumberFormat('es-ES', {
+                style: 'currency',
+                currency: 'EUR',
+                minimumFractionDigits: 2,
+                maximumFractionDigits: 2
+            }).format(num);
+        }
+
+        // CALCULADORA 1: SUELDO NETO (ACTUALIZADA MEI 2026: 6,50% / 6,55%)
+        function calculateNetSalary() {
+            const gross = Math.max(0, parseFloat(document.getElementById('grossSalary').value) || 0);
+            const payments = parseInt(document.getElementById('numPayments').value) || 14;
+            const contract = document.getElementById('contractType').value;
+            const family = document.getElementById('familySituation').value;
+
+            const ssRate = contract === 'indefinido' ? 0.0650 : 0.0655;
+            const cappedGrossForSS = Math.min(gross, 61214);
+            const ssAmount = cappedGrossForSS * ssRate;
+
+            const netWorkIncomePrev = Math.max(0, gross - ssAmount - 2000);
+
+            let workReduction = 0;
+            if (netWorkIncomePrev <= 14852) {
+                workReduction = 7302;
+            } else if (netWorkIncomePrev < 19747.5) {
+                workReduction = Math.max(0, 7302 - 1.75 * (netWorkIncomePrev - 14852));
+            }
+
+            const taxableBase = Math.max(0, netWorkIncomePrev - workReduction);
+
+            let personalMin = 5550;
+            if (family === 'children1') personalMin += 2400;
+            if (family === 'children2') personalMin += 5100;
+
+            const brackets = [
+                { limit: 12450, rate: 0.19 },
+                { limit: 20200, rate: 0.24 },
+                { limit: 35200, rate: 0.30 },
+                { limit: 60000, rate: 0.37 },
+                { limit: 300000, rate: 0.45 },
+                { limit: Infinity, rate: 0.47 }
+            ];
+
+            let taxGross = 0;
+            let prevLimit = 0;
+            for (const b of brackets) {
+                if (taxableBase > prevLimit) {
+                    const amountInBracket = Math.min(taxableBase, b.limit) - prevLimit;
+                    taxGross += amountInBracket * b.rate;
+                    prevLimit = b.limit;
+                } else {
+                    break;
+                }
+            }
+
+            const minTaxCredit = Math.min(taxableBase, personalMin) * 0.19;
+            let irpfAmount = gross <= 16576 ? 0 : Math.max(0, taxGross - minTaxCredit);
+            const effectiveIrpfPct = gross > 0 ? (irpfAmount / gross) * 100 : 0;
+
+            const netAnnual = Math.max(0, gross - ssAmount - irpfAmount);
+            const netMonthly = netAnnual / payments;
+
+            document.getElementById('resPaymentsLabel').innerText = `${payments} pagas`;
+            document.getElementById('resNetMonthly').innerText = formatEUR(netMonthly);
+            document.getElementById('resNetAnnual').innerText = formatEUR(netAnnual);
+            document.getElementById('resGrossAnnual').innerText = formatEUR(gross);
+            document.getElementById('resSS').innerText = `- ${formatEUR(ssAmount)}`;
+            document.getElementById('resIrpfPct').innerText = `${effectiveIrpfPct.toFixed(2)}%`;
+            document.getElementById('resIrpf').innerText = `- ${formatEUR(irpfAmount)}`;
+        }
+
+        // CALCULADORA 2: INTERÉS COMPUESTO + INFLACIÓN
+        function calculateCompound() {
+            const c0 = Math.max(0, parseFloat(document.getElementById('initialCapital').value) || 0);
+            const pmt = Math.max(0, parseFloat(document.getElementById('monthlyContribution').value) || 0);
+            const ratePct = Math.max(0, parseFloat(document.getElementById('annualRate').value) || 0);
+            const inflPct = Math.max(0, parseFloat(document.getElementById('inflationRate').value) || 0);
+            const freq = parseInt(document.getElementById('compoundFreq').value) || 12;
+            const years = parseInt(document.getElementById('yearsHorizon').value) || 1;
+
+            const rAnnual = ratePct / 100;
+            const inflAnnual = inflPct / 100;
+
+            let balance = c0;
+            let contributed = c0;
+            const yearlyData = [];
+
+            for (let y = 1; y <= years; y++) {
+                if (freq === 12) {
+                    const rMonth = rAnnual / 12;
+                    for (let m = 1; m <= 12; m++) {
+                        balance = (balance + pmt) * (1 + rMonth);
+                        contributed += pmt;
+                    }
+                } else {
+                    const annualContrib = pmt * 12;
+                    balance = (balance + annualContrib) * (1 + rAnnual);
+                    contributed += annualContrib;
+                }
+                const interest = Math.max(0, balance - contributed);
+                const realValue = balance / Math.pow(1 + inflAnnual, y);
+                yearlyData.push({ year: y, contributed, interest, balance, realValue });
+            }
+
+            const finalRow = yearlyData[yearlyData.length - 1];
+            document.getElementById('resFinalBalance').innerText = formatEUR(finalRow.balance);
+            document.getElementById('resRealBalance').innerText = formatEUR(finalRow.realValue);
+            document.getElementById('resTotalContributed').innerText = formatEUR(finalRow.contributed);
+            document.getElementById('resTotalInterest').innerText = `+ ${formatEUR(finalRow.interest)}`;
+
+            renderCompoundSVG(yearlyData);
+            renderCompoundTable(yearlyData);
+        }
+
+        function renderCompoundSVG(data) {
+            const container = document.getElementById('compoundChartContainer');
+            if (!container || data.length === 0) return;
+
+            const maxVal = Math.max(...data.map(d => d.balance), 1);
+            const w = 500;
+            const h = 160;
+            const padBottom = 22;
+            const chartH = h - padBottom;
+            const barGap = 4;
+            const barW = Math.max(4, (w - barGap * data.length) / data.length);
+
+            const barsSvg = data.map((d, i) => {
+                const x = i * (barW + barGap);
+                const totalH = (d.balance / maxVal) * chartH;
+                const contribH = (d.contributed / maxVal) * chartH;
+                const interestH = Math.max(0, totalH - contribH);
+
+                const yContrib = chartH - contribH;
+                const yInterest = yContrib - interestH;
+
+                const showLabel = data.length <= 12 || d.year === 1 || d.year === data.length || d.year % 5 === 0;
+                const labelSvg = showLabel
+                    ? `<text x="${x + barW / 2}" y="${h - 6}" text-anchor="middle" font-size="9" fill="#64748B">A${d.year}</text>`
+                    : '';
+
+                return `
+                    <g>
+                        <title>Año ${d.year}: Aportado ${formatEUR(d.contributed)} | Intereses ${formatEUR(d.interest)} | Total ${formatEUR(d.balance)}</title>
+                        <rect x="${x}" y="${yContrib}" width="${barW}" height="${contribH}" fill="#0F2942" rx="1.5"></rect>
+                        <rect x="${x}" y="${yInterest}" width="${barW}" height="${interestH}" fill="#0D7A5F" rx="1.5"></rect>
+                        ${labelSvg}
+                    </g>
+                `;
+            }).join('');
+
+            container.innerHTML = `
+                <svg viewBox="0 0 ${w} ${h}" class="w-full h-full overflow-visible" role="img" aria-label="Gráfico de evolución del capital aportado frente a intereses generados">
+                    <line x1="0" y1="${chartH}" x2="${w}" y2="${chartH}" stroke="#CBD5E1" stroke-width="1"></line>
+                    ${barsSvg}
+                </svg>
+            `;
+        }
+
+        function renderCompoundTable(data) {
+            const tbody = document.getElementById('compoundTableBody');
+            if (!tbody) return;
+            tbody.innerHTML = data.map(row => `
+                <tr class="hover:bg-slate-50">
+                    <td class="p-2.5 font-semibold text-navy-900">Año ${row.year}</td>
+                    <td class="p-2.5 text-slate-700">${formatEUR(row.contributed)}</td>
+                    <td class="p-2.5 text-emerald-700 font-medium">+ ${formatEUR(row.interest)}</td>
+                    <td class="p-2.5 font-bold text-navy-900">${formatEUR(row.balance)}</td>
+                    <td class="p-2.5 text-slate-600">${formatEUR(row.realValue)}</td>
+                </tr>
+            `).join('');
+        }
+
+        function toggleCompoundTable() {
+            const wrapper = document.getElementById('compoundTableWrapper');
+            wrapper.classList.toggle('hidden');
+        }
+
+        // CALCULADORA 3: FINIQUITO E INDEMNIZACIÓN (CON MESES DEVENGADOS DE PAGA EXTRA)
+        function toggleExtraPayMonths() {
+            const mode = document.getElementById('finExtraPay').value;
+            const group = document.getElementById('finExtraMonthsGroup');
+            if (group) {
+                group.classList.toggle('hidden', mode === 'prorrateadas');
+            }
+        }
+
+        function calculateFiniquito() {
+            const grossAnnual = Math.max(0, parseFloat(document.getElementById('finGrossAnnual').value) || 0);
+            const reason = document.getElementById('finEndReason').value;
+            const monthsWorked = Math.max(0, parseFloat(document.getElementById('finMonthsWorked').value) || 0);
+            const daysInput = document.getElementById('finDaysMonth');
+            const daysMonth = Math.min(31, Math.max(0, parseFloat(daysInput.value) || 0));
+            const vacationDays = Math.max(0, parseFloat(document.getElementById('finVacationDays').value) || 0);
+            const extraPayMode = document.getElementById('finExtraPay').value;
+            const extraMonthsAccrued = Math.min(6, Math.max(0, parseFloat(document.getElementById('finExtraMonthsAccrued').value) || 0));
+
+            const dailyRate = grossAnnual / 365;
+            const monthSalary = dailyRate * daysMonth;
+            const vacationAmount = dailyRate * vacationDays;
+
+            let extraAmount = 0;
+            if (extraPayMode === 'no_prorrateadas') {
+                const oneExtraPay = grossAnnual / 14;
+                extraAmount = oneExtraPay * (extraMonthsAccrued / 6);
+            }
+
+            let daysPerYear = 0;
+            let maxMonthsCap = Infinity;
+            if (reason === 'fin_contrato') {
+                daysPerYear = 12;
+            } else if (reason === 'objetivo') {
+                daysPerYear = 20;
+                maxMonthsCap = 12;
+            } else if (reason === 'improcedente') {
+                daysPerYear = 33;
+                maxMonthsCap = 24;
+            }
+
+            const yearsWorked = monthsWorked / 12;
+            const rawIndemnity = dailyRate * daysPerYear * yearsWorked;
+            const maxCapEur = (grossAnnual / 12) * maxMonthsCap;
+            const indemnityAmount = Math.min(rawIndemnity, maxCapEur);
+
+            const totalFiniquito = monthSalary + vacationAmount + extraAmount + indemnityAmount;
+
+            document.getElementById('resFinDailyRate').innerText = `${formatEUR(dailyRate)} / día`;
+            document.getElementById('resFinMonthSalary').innerText = formatEUR(monthSalary);
+            document.getElementById('resFinVacations').innerText = formatEUR(vacationAmount);
+            document.getElementById('resFinExtras').innerText = formatEUR(extraAmount);
+            document.getElementById('resFinIndemnity').innerText = formatEUR(indemnityAmount);
+            document.getElementById('resFinTotal').innerText = formatEUR(totalFiniquito);
+        }
+
+        // =========================================================
+        // CONTACTO OPERATIVO (MAILTO REAL + COPIA DE CORREO)
+        // =========================================================
+        function handleContactSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('contactName').value.trim();
+            const email = document.getElementById('contactEmail').value.trim();
+            const subject = document.getElementById('contactSubject').value;
+            const message = document.getElementById('contactMessage').value.trim();
+
+            const mailSubject = encodeURIComponent(`[TrámiteClaro] ${subject} - ${name}`);
+            const mailBody = encodeURIComponent(`Nombre: ${name}\nCorreo de respuesta: ${email}\nMotivo: ${subject}\n\nMensaje:\n${message}`);
+            window.location.href = `mailto:redaccion@tramiteclaro.es?subject=${mailSubject}&body=${mailBody}`;
+        }
+
+        function copyEditorialEmail() {
+            if (navigator.clipboard) {
+                navigator.clipboard.writeText('redaccion@tramiteclaro.es').then(() => {
+                    const btn = document.getElementById('btnCopyEmail');
+                    if (btn) {
+                        btn.innerText = 'Dirección copiada';
+                        setTimeout(() => { btn.innerText = 'Copiar dirección de correo'; }, 3000);
+                    }
+                });
+            }
+        }
+    </script>
+</body>
+</html>
